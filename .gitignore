@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# jupyternotebooks
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# 
+*.rds
+*.stanfit
+*.h5
+*.nc
+
+# PyMC / ArviZ 
+.pymc_cache/
+arviz_cache/
+
+# Markdown build artifacts
+_site/
+build/
+*.html
+*.pdf
+*.docx
