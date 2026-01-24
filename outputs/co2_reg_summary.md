@@ -3,8 +3,8 @@
 Dep. Variable:                log_CO2   R-squared:                       0.862
 Model:                            OLS   Adj. R-squared:                  0.862
 Method:                 Least Squares   F-statistic:                 1.164e+04
-Date:                Fri, 23 Jan 2026   Prob (F-statistic):               0.00
-Time:                        23:42:13   Log-Likelihood:                -8077.6
+Date:                Sat, 24 Jan 2026   Prob (F-statistic):               0.00
+Time:                        13:19:12   Log-Likelihood:                -8077.6
 No. Observations:                7431   AIC:                         1.617e+04
 Df Residuals:                    7426   BIC:                         1.620e+04
 Df Model:                           4                                         

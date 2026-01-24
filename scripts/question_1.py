@@ -123,7 +123,11 @@ if download_socioeconomic in ["y","yes"]:
     "NV.SRV.TOTL.KD": "SERVICES_2015_USD",
     "SP.DYN.LE00.IN": "LIFE_EXPECTANCY",
     "SE.SCH.LIFE": "SCHOOL_EXPECTANCY_YEARS",
-    "NY.GDP.PCAP.KD":"GDP_PER_CAPITA_CONSTANT_2015_USD"
+    "NY.GDP.PCAP.KD":"GDP_PER_CAPITA_CONSTANT_2015_USD",
+    "IS.VEH.NVEH.P3": "MOTOR_VEHICLES_PER_1OOO_PEOPLE", #Motor vehicles (per 1,000 people)
+    "IS.VEH.PCAR.P3": "PASSENGER_CAR_PER_1000_PEOPLE", #Passenger cars (per 1,000 people)
+    "IS.VEH.ROAD.K1": "VEHICLES_PER_KM_ROAD", #Vehicles (per km of road)
+    "AG.SRF.TOTL.K2": "AREA_KM2"
     }
 
     data = wbdata.get_dataframe(
