@@ -22,8 +22,9 @@ These considerations are the reason why no modifications were made to the script
 The model was specified by the following equation:
 
 $$
-\log(\text{CO2}) = \log(\text{GDP}_{2015, \text{USD}}) + \log(\text{POPULATION}) + \log(\text{AREA}_{\text{KM}^2}) + \text{ALTERNATIVE\_AND\_NUCLEAR\_ENERGY\_SHARE}
+\log(\text{CO2}) = \log(\text{GDP}_{2015, \text{USD}}) + \log(\text{POPULATION}) + \log(\text{AREA}_{\text{KM}^2}) + \text{ALTERNATIVE AND NUCLEAR ENERGY SHARE}
 $$
+
 
 
 The logic behind this specification is as follows: CO2 emissions depend on:
