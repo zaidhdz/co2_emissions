@@ -21,7 +21,7 @@ Starting Scraping...
 
 
 #%%
-years = [2021, 2015, 2010, 2005]
+years = list(range(2005, 2022))
 
 for i in years:
     url = f"https://datosmacro.expansion.com/negocios/vehiculos-en-uso?anio={i}"
@@ -37,7 +37,7 @@ for i in years:
 
 print("""
 ========================================================================================================
-Scraping Ending...
+Scraping ended
 ========================================================================================================
 """)
 #%%    

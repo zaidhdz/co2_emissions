@@ -142,7 +142,7 @@ md_text = f"""
 - **MAE:** {test_mae:.4f}
 
 """
-output_path = "../outputs/model_metrics.md"
+output_path = "../outputs/q1_model_metrics.md"
 
 with open(output_path, "w", encoding="utf-8") as f:
     f.write(md_text)
@@ -305,6 +305,6 @@ print("Simulation saved at ../data/co2_gdp_simulation_test.csv")
 
 print("""
 ========================================================================================================
-Script 2 completed, task 1 solved.
+Script 2 completed, task 3 solved.
 ========================================================================================================
 """)

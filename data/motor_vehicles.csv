@@ -1,415 +1,4 @@
 pais,VEHICLES_PER_1K_PEOPLE,date,country
-España,629.13,2021,Spain
-Alemania,633.46,2021,Germany
-Reino Unido,639.66,2021,United Kingdom
-Francia,671.58,2021,France
-Italia,765.75,2021,Italy
-Portugal,644.11,2021,Portugal
-Estados Unidos,872.41,2021,USA
-Japón,609.48,2021,Japan
-China,225.22,2021,China
-Emiratos Árabes Unidos,342.5,2021,United Arab Emirates
-Afganistán,46.59,2021,Afghanistan
-Albania,167.31,2021,Albania
-Angola,31.29,2021,Angola
-Argentina,310.35,2021,Argentina
-Austria,636.14,2021,Austria
-Australia,738.34,2021,Australia
-Azerbaiyán,134.14,2021,Azerbaijan
-Bosnia y Herzegovina,259.09,2021,Bosnia and Herzegovina
-Barbados,387.32,2021,Barbados
-Bangladés,3.97,2021,Bangladesh
-Bélgica,591.19,2021,Belgium
-Burkina Faso,15.82,2021,Burkina Faso
-Bulgaria,518.35,2021,Bulgaria
-Baréin,422.24,2021,Bahrain
-Burundi,5.7,2021,Burundi
-Benin,22.18,2021,Benin
-Brunéi,730.33,2021,Brunei
-Bolivia,71.1,2021,Bolivia
-Brasil,218.59,2021,Brazil
-Bahamas,351.35,2021,Bahamas
-Botsuana,169.93,2021,Botswana
-Bielorrusia,397.01,2021,Belarus
-Belice,140.06,2021,Belize
-Canadá,704.42,2021,Canada
-República Democrática del Congo,24.44,2021,Democratic Republic of the Congo
-Suiza,603.77,2021,Swiss
-Costa de Marfil,37.88,2021,Ivory Coast
-Chile,244.14,2021,Chili
-Camerún,15.24,2021,Cameroon
-Colombia,112.28,2021,Colombia
-Costa Rica,221.89,2021,Costa Rica
-Cuba,42.57,2021,Cuba
-Chipre,766.71,2021,Cyprus
-Chequia,676.15,2021,Czechia
-Dinamarca,546.03,2021,Denmark
-República Dominicana,161.38,2021,Dominican Republic
-Argelia,142.3,2021,Algeria
-Ecuador,152.82,2021,Ecuador
-Estonia,729.37,2021,Estonia
-Egipto,68.77,2021,Egypt
-Etiopía,1.74,2021,Ethiopia
-Finlandia,577.57,2021,Finland
-Georgia,280.59,2021,Georgia
-Ghana,31.01,2021,Ghana
-Grecia,631.46,2021,Greece
-Guatemala,116.61,2021,Guatemala
-Hong Kong,92.24,2021,Hong Kong
-Honduras,17.56,2021,Honduras
-Croacia,521.24,2021,Croatia
-Haití,7.6,2021,Haiti
-Hungría,482.06,2021,Hungary
-Indonesia,78.14,2021,Indonesia
-Irlanda,528.86,2021,Ireland
-Israel,384.26,2021,Israel
-India,32.57,2021,India
-Irak,111.96,2021,Iraq
-Irán,189.95,2021,Iran
-Islandia,695.18,2021,Iceland
-Jamaica,69.88,2021,Jamaica
-Jordania,119.02,2021,Jordan
-Kenia,31.9,2021,Kenya
-Kirguistán,225.61,2021,Kyrgyzstan
-Corea del Sur,457.8,2021,South Korea
-Kuwait,478.01,2021,Kuwait
-Kazajistán,228.36,2021,Kazakhstan
-Líbano,106.74,2021,Lebanon
-Sri Lanka,70.09,2021,Sri Lanka
-Liberia,14.09,2021,Liberia
-Lituania,521.51,2021,Lithuania
-Luxemburgo,775.27,2021,Luxembourg
-Letonia,457.35,2021,Latvia
-Libia,462.69,2021,Libya
-Marruecos,114.6,2021,Morocco
-Moldavia,201.37,2021,Moldova
-Madagascar,28.08,2021,Madagascar
-Macedonia del Norte,205.56,2021,North Macedonia
-Malí,10.92,2021,Mali
-Mauritania,10.34,2021,Mauritania
-Malta,721.73,2021,Malta
-Mauricio,187.53,2021,Mauritius
-Malaui,7.67,2021,Malawi
-México,351.66,2021,Mexico
-Malasia,547.01,2021,Malaysia
-Mozambique,14.79,2021,Mozambique
-Nigeria,54.23,2021,Nigeria
-Nicaragua,76.35,2021,Nicaragua
-Países Bajos,589.33,2021,Netherlands
-Noruega,634.33,2021,Norway
-Nueva Zelanda,867.99,2021,New Zealand
-Omán,235.63,2021,Oman
-Panamá,170.4,2021,Panama
-Perú,90.28,2021,Peru
-Filipinas,39.54,2021,Philippines
-Pakistán,20.87,2021,Pakistan
-Polonia,816.92,2021,Poland
-Estado de Palestina,89.4,2021,State of Palestine
-Paraguay,106.79,2021,Paraguay
-Catar,418.38,2021,Taste
-Rumanía,464.93,2021,Romania
-Serbia,353.73,2021,Serbia
-Rusia,361.39,2021,Russia
-Arabia Saudita,221.36,2021,Saudi Arabia
-Sudán,2.77,2021,Sudan
-Suecia,544.53,2021,Sweden
-Singapur,146.95,2021,Singapore
-Eslovenia,634.9,2021,Slovenia
-Eslovaquia,556.29,2021,Slovakia
-Senegal,45.27,2021,Senegal
-Surinam,340.39,2021,Surinam
-El Salvador,42.04,2021,El Salvador
-Siria,466.02,2021,Syria
-Togo,25.84,2021,Togo
-Tailandia,283.28,2021,Thailand
-Túnez,128.61,2021,Tunisia
-Türkiye,223.33,2021,Türkiye
-Trinidad y Tobago,289.78,2021,Trinidad and Tobago
-Taiwan,347.75,2021,Taiwan
-Tanzania,7.3,2021,Tanzania
-Ucrania,204.01,2021,Ukraine
-Uganda,13.81,2021,Uganda
-Uruguay,276.42,2021,Uruguay
-Venezuela,148.87,2021,Venezuela
-Viet Nam,49.04,2021,Vietnam
-Yemen,32.09,2021,Yemen
-Sudáfrica,172.3,2021,South Africa
-Zambia,22.77,2021,Zambia
-Zimbabue,66.79,2021,Zimbabwe
-España,591.36,2015,Spain
-Alemania,589.31,2015,Germany
-Reino Unido,584.59,2015,United Kingdom
-Francia,580.03,2015,France
-Italia,702.12,2015,Italy
-Portugal,566.3,2015,Portugal
-Estados Unidos,823.3,2015,USA
-Japón,609.58,2015,Japan
-China,117.73,2015,China
-Emiratos Árabes Unidos,244.91,2015,United Arab Emirates
-Afganistán,46.59,2015,Afghanistan
-Albania,167.31,2015,Albania
-Angola,31.29,2015,Angola
-Argentina,318.47,2015,Argentina
-Austria,597.87,2015,Austria
-Australia,717.14,2015,Australia
-Azerbaiyán,134.14,2015,Azerbaijan
-Bosnia y Herzegovina,259.09,2015,Bosnia and Herzegovina
-Barbados,387.32,2015,Barbados
-Bangladés,3.97,2015,Bangladesh
-Bélgica,568.13,2015,Belgium
-Burkina Faso,15.82,2015,Burkina Faso
-Bulgaria,523.13,2015,Bulgaria
-Baréin,422.24,2015,Bahrain
-Burundi,5.7,2015,Burundi
-Benin,22.18,2015,Benin
-Brunéi,730.33,2015,Brunei
-Bolivia,71.1,2015,Bolivia
-Brasil,211.18,2015,Brazil
-Bahamas,351.35,2015,Bahamas
-Botsuana,169.93,2015,Botswana
-Bielorrusia,368.69,2015,Belarus
-Belice,140.06,2015,Belize
-Canadá,650.19,2015,Canada
-República Democrática del Congo,24.44,2015,Democratic Republic of the Congo
-Suiza,591.38,2015,Swiss
-Costa de Marfil,37.88,2015,Ivory Coast
-Chile,247.34,2015,Chili
-Camerún,15.24,2015,Cameroon
-Colombia,115.14,2015,Colombia
-Costa Rica,221.89,2015,Costa Rica
-Cuba,42.57,2015,Cuba
-Chipre,687.97,2015,Cyprus
-Chequia,558.06,2015,Czechia
-Dinamarca,497.3,2015,Denmark
-República Dominicana,161.38,2015,Dominican Republic
-Argelia,134.37,2015,Algeria
-Ecuador,139.37,2015,Ecuador
-Estonia,595.16,2015,Estonia
-Egipto,64.42,2015,Egypt
-Etiopía,1.74,2015,Ethiopia
-Finlandia,493.53,2015,Finland
-Georgia,280.59,2015,Georgia
-Ghana,31.01,2015,Ghana
-Grecia,575.43,2015,Greece
-Guatemala,116.61,2015,Guatemala
-Hong Kong,92.24,2015,Hong Kong
-Honduras,17.56,2015,Honduras
-Croacia,402.48,2015,Croatia
-Haití,7.6,2015,Haiti
-Hungría,379.48,2015,Hungary
-Indonesia,65.23,2015,Indonesia
-Irlanda,489.96,2015,Ireland
-Israel,353.26,2015,Israel
-India,21.73,2015,India
-Irak,103.83,2015,Iraq
-Irán,179.0,2015,Iran
-Islandia,787.14,2015,Iceland
-Jamaica,69.88,2015,Jamaica
-Jordania,119.02,2015,Jordan
-Kenia,31.9,2015,Kenya
-Kirguistán,225.61,2015,Kyrgyzstan
-Corea del Sur,411.45,2015,South Korea
-Kuwait,478.01,2015,Kuwait
-Kazajistán,250.68,2015,Kazakhstan
-Líbano,106.74,2015,Lebanon
-Sri Lanka,70.09,2015,Sri Lanka
-Liberia,14.09,2015,Liberia
-Lituania,467.55,2015,Lithuania
-Luxemburgo,733.25,2015,Luxembourg
-Letonia,390.99,2015,Latvia
-Libia,416.01,2015,Libya
-Marruecos,100.81,2015,Morocco
-Moldavia,201.37,2015,Moldova
-Madagascar,28.08,2015,Madagascar
-Macedonia del Norte,205.56,2015,North Macedonia
-Malí,10.92,2015,Mali
-Mauritania,10.34,2015,Mauritania
-Malta,721.73,2015,Malta
-Mauricio,187.53,2015,Mauritius
-Malaui,7.67,2015,Malawi
-México,305.26,2015,Mexico
-Malasia,426.75,2015,Malaysia
-Mozambique,14.79,2015,Mozambique
-Nigeria,47.69,2015,Nigeria
-Nicaragua,76.35,2015,Nicaragua
-Países Bajos,553.33,2015,Netherlands
-Noruega,610.52,2015,Norway
-Nueva Zelanda,803.79,2015,New Zealand
-Omán,235.63,2015,Oman
-Panamá,170.4,2015,Panama
-Perú,81.58,2015,Peru
-Filipinas,37.53,2015,Philippines
-Pakistán,16.48,2015,Pakistan
-Polonia,638.72,2015,Poland
-Estado de Palestina,89.4,2015,State of Palestine
-Paraguay,106.79,2015,Paraguay
-Catar,418.38,2015,Taste
-Rumanía,304.1,2015,Romania
-Serbia,288.52,2015,Serbia
-Rusia,350.44,2015,Russia
-Arabia Saudita,221.36,2015,Saudi Arabia
-Sudán,2.77,2015,Sudan
-Suecia,535.92,2015,Sweden
-Singapur,146.95,2015,Singapore
-Eslovenia,575.42,2015,Slovenia
-Eslovaquia,438.35,2015,Slovakia
-Senegal,45.27,2015,Senegal
-Surinam,340.39,2015,Surinam
-El Salvador,42.04,2015,El Salvador
-Siria,355.22,2015,Syria
-Togo,25.84,2015,Togo
-Tailandia,225.43,2015,Thailand
-Túnez,128.61,2015,Tunisia
-Türkiye,195.08,2015,Türkiye
-Trinidad y Tobago,289.78,2015,Trinidad and Tobago
-Taiwan,326.8,2015,Taiwan
-Tanzania,7.3,2015,Tanzania
-Ucrania,213.66,2015,Ukraine
-Uganda,13.81,2015,Uganda
-Uruguay,276.42,2015,Uruguay
-Venezuela,147.51,2015,Venezuela
-Viet Nam,23.66,2015,Vietnam
-Yemen,32.09,2015,Yemen
-Sudáfrica,172.33,2015,South Africa
-Zambia,22.77,2015,Zambia
-Zimbabue,66.79,2015,Zimbabwe
-España,589.56,2010,Spain
-Alemania,564.21,2010,Germany
-Reino Unido,562.95,2010,United Kingdom
-Francia,580.87,2010,France
-Italia,694.76,2010,Italy
-Portugal,551.7,2010,Portugal
-Estados Unidos,802.44,2010,USA
-Japón,590.63,2010,Japan
-China,58.18,2010,China
-Emiratos Árabes Unidos,206.68,2010,United Arab Emirates
-Afganistán,33.74,2010,Afghanistan
-Albania,132.79,2010,Albania
-Angola,30.82,2010,Angola
-Argentina,248.01,2010,Argentina
-Austria,578.73,2010,Austria
-Australia,694.63,2010,Australia
-Azerbaiyán,105.77,2010,Azerbaijan
-Bosnia y Herzegovina,209.37,2010,Bosnia and Herzegovina
-Barbados,353.57,2010,Barbados
-Bangladés,3.36,2010,Bangladesh
-Bélgica,549.08,2010,Belgium
-Burkina Faso,10.32,2010,Burkina Faso
-Bulgaria,401.66,2010,Bulgaria
-Baréin,360.64,2010,Bahrain
-Burundi,5.55,2010,Burundi
-Benin,21.13,2010,Benin
-Brunéi,286.38,2010,Brunei
-Bolivia,53.82,2010,Bolivia
-Brasil,164.88,2010,Brazil
-Bahamas,353.28,2010,Bahamas
-Botsuana,136.71,2010,Botswana
-Bielorrusia,321.1,2010,Belarus
-Belice,90.06,2010,Belize
-Canadá,624.33,2010,Canada
-República Democrática del Congo,24.73,2010,Democratic Republic of the Congo
-Suiza,569.64,2010,Swiss
-Costa de Marfil,36.42,2010,Ivory Coast
-Chile,186.94,2010,Chili
-Camerún,14.29,2010,Cameroon
-Colombia,89.57,2010,Colombia
-Costa Rica,183.99,2010,Costa Rica
-Cuba,38.5,2010,Cuba
-Chipre,699.13,2010,Cyprus
-Chequia,495.58,2010,Czechia
-Dinamarca,479.08,2010,Denmark
-República Dominicana,140.84,2010,Dominican Republic
-Argelia,110.65,2010,Algeria
-Ecuador,113.54,2010,Ecuador
-Estonia,479.9,2010,Estonia
-Egipto,53.53,2010,Egypt
-Etiopía,1.67,2010,Ethiopia
-Finlandia,480.09,2010,Finland
-Georgia,153.72,2010,Georgia
-Ghana,27.2,2010,Ghana
-Grecia,590.01,2010,Greece
-Guatemala,101.73,2010,Guatemala
-Hong Kong,79.69,2010,Hong Kong
-Honduras,15.27,2010,Honduras
-Croacia,393.01,2010,Croatia
-Haití,7.45,2010,Haiti
-Hungría,345.8,2010,Hungary
-Indonesia,66.61,2010,Indonesia
-Irlanda,481.27,2010,Ireland
-Israel,321.36,2010,Israel
-India,14.47,2010,India
-Irak,86.88,2010,Iraq
-Irán,123.8,2010,Iran
-Islandia,763.07,2010,Iceland
-Jamaica,63.43,2010,Jamaica
-Jordania,116.14,2010,Jordan
-Kenia,25.03,2010,Kenya
-Kirguistán,157.44,2010,Kyrgyzstan
-Corea del Sur,362.07,2010,South Korea
-Kuwait,492.85,2010,Kuwait
-Kazajistán,219.28,2010,Kazakhstan
-Líbano,109.29,2010,Lebanon
-Sri Lanka,48.93,2010,Sri Lanka
-Liberia,13.88,2010,Liberia
-Lituania,602.39,2010,Lithuania
-Luxemburgo,732.76,2010,Luxembourg
-Letonia,343.98,2010,Latvia
-Libia,351.27,2010,Libya
-Marruecos,85.75,2010,Morocco
-Moldavia,156.42,2010,Moldova
-Madagascar,25.61,2010,Madagascar
-Macedonia del Norte,168.29,2010,North Macedonia
-Malí,9.41,2010,Mali
-Mauritania,10.65,2010,Mauritania
-Malta,677.13,2010,Malta
-Mauricio,136.45,2010,Mauritius
-Malaui,8.02,2010,Malawi
-México,265.62,2010,Mexico
-Malasia,358.64,2010,Malaysia
-Mozambique,13.39,2010,Mozambique
-Nigeria,18.54,2010,Nigeria
-Nicaragua,66.58,2010,Nicaragua
-Países Bajos,529.3,2010,Netherlands
-Noruega,580.45,2010,Norway
-Nueva Zelanda,637.95,2010,New Zealand
-Omán,226.82,2010,Oman
-Panamá,119.71,2010,Panama
-Perú,62.04,2010,Peru
-Filipinas,33.85,2010,Philippines
-Pakistán,13.1,2010,Pakistan
-Polonia,537.51,2010,Poland
-Estado de Palestina,54.93,2010,State of Palestine
-Paraguay,94.78,2010,Paraguay
-Catar,425.66,2010,Taste
-Rumanía,248.92,2010,Romania
-Serbia,237.92,2010,Serbia
-Rusia,284.63,2010,Russia
-Arabia Saudita,203.1,2010,Saudi Arabia
-Sudán,2.34,2010,Sudan
-Suecia,517.76,2010,Sweden
-Singapur,157.11,2010,Singapore
-Eslovenia,566.07,2010,Slovenia
-Eslovaquia,365.51,2010,Slovakia
-Senegal,37.78,2010,Senegal
-Surinam,286.57,2010,Surinam
-El Salvador,33.45,2010,El Salvador
-Siria,227.64,2010,Syria
-Togo,23.47,2010,Togo
-Tailandia,157.75,2010,Thailand
-Túnez,118.33,2010,Tunisia
-Türkiye,152.82,2010,Türkiye
-Trinidad y Tobago,271.84,2010,Trinidad and Tobago
-Taiwan,294.71,2010,Taiwan
-Tanzania,7.45,2010,Tanzania
-Ucrania,178.25,2010,Ukraine
-Uganda,11.99,2010,Uganda
-Uruguay,199.74,2010,Uruguay
-Venezuela,172.07,2010,Venezuela
-Viet Nam,17.46,2010,Vietnam
-Yemen,28.37,2010,Yemen
-Sudáfrica,158.67,2010,South Africa
-Zambia,22.48,2010,Zambia
-Zimbabue,60.53,2010,Zimbabwe
 España,571.64,2005,Spain
 Alemania,597.09,2005,Germany
 Reino Unido,567.36,2005,United Kingdom
@@ -547,3 +136,2195 @@ Yemen,26.68,2005,Yemen
 Sudáfrica,142.98,2005,South Africa
 Zambia,31.73,2005,Zambia
 Zimbabue,57.4,2005,Zimbabwe
+España,585.65,2006,Spain
+Alemania,604.29,2006,Germany
+Reino Unido,572.02,2006,United Kingdom
+Francia,576.02,2006,France
+Italia,681.53,2006,Italy
+Portugal,534.06,2006,Portugal
+Estados Unidos,819.9,2006,USA
+Japón,593.83,2006,Japan
+China,28.13,2006,China
+Emiratos Árabes Unidos,178.82,2006,United Arab Emirates
+Afganistán,26.92,2006,Afghanistan
+Albania,101.42,2006,Albania
+Angola,16.62,2006,Angola
+Argentina,184.11,2006,Argentina
+Austria,552.82,2006,Austria
+Australia,677.67,2006,Australia
+Azerbaiyán,78.97,2006,Azerbaijan
+Bosnia y Herzegovina,163.63,2006,Bosnia and Herzegovina
+Barbados,334.55,2006,Barbados
+Bangladés,3.03,2006,Bangladesh
+Bélgica,530.97,2006,Belgium
+Burkina Faso,8.97,2006,Burkina Faso
+Bulgaria,266.22,2006,Bulgaria
+Baréin,346.68,2006,Bahrain
+Burundi,4.7,2006,Burundi
+Benin,18.29,2006,Benin
+Brunéi,246.58,2006,Brunei
+Bolivia,42.61,2006,Bolivia
+Brasil,128.43,2006,Brazil
+Bahamas,349.4,2006,Bahamas
+Botsuana,91.19,2006,Botswana
+Bielorrusia,247.98,2006,Belarus
+Belice,92.78,2006,Belize
+Canadá,601.14,2006,Canada
+República Democrática del Congo,27.66,2006,Democratic Republic of the Congo
+Suiza,571.2,2006,Swiss
+Costa de Marfil,33.34,2006,Ivory Coast
+Chile,156.1,2006,Chili
+Camerún,13.68,2006,Cameroon
+Colombia,72.97,2006,Colombia
+Costa Rica,150.94,2006,Costa Rica
+Cuba,36.71,2006,Cuba
+Chipre,649.15,2006,Cyprus
+Chequia,457.47,2006,Czechia
+Dinamarca,467.22,2006,Denmark
+República Dominicana,118.29,2006,Dominican Republic
+Argelia,93.19,2006,Algeria
+Ecuador,93.85,2006,Ecuador
+Estonia,485.66,2006,Estonia
+Egipto,42.72,2006,Egypt
+Etiopía,1.81,2006,Ethiopia
+Finlandia,488.96,2006,Finland
+Georgia,106.04,2006,Georgia
+Ghana,17.84,2006,Ghana
+Grecia,524.63,2006,Greece
+Guatemala,77.42,2006,Guatemala
+Hong Kong,73.73,2006,Hong Kong
+Honduras,15.72,2006,Honduras
+Croacia,372.4,2006,Croatia
+Haití,7.92,2006,Haiti
+Hungría,337.86,2006,Hungary
+Indonesia,48.03,2006,Indonesia
+Irlanda,483.27,2006,Ireland
+Israel,295.82,2006,Israel
+India,9.83,2006,India
+Irak,80.42,2006,Iraq
+Irán,108.8,2006,Iran
+Islandia,737.8,2006,Iceland
+Jamaica,60.57,2006,Jamaica
+Jordania,94.8,2006,Jordan
+Kenia,19.82,2006,Kenya
+Kirguistán,93.66,2006,Kyrgyzstan
+Corea del Sur,328.15,2006,South Korea
+Kuwait,511.79,2006,Kuwait
+Kazajistán,139.27,2006,Kazakhstan
+Líbano,108.26,2006,Lebanon
+Sri Lanka,45.94,2006,Sri Lanka
+Liberia,16.52,2006,Liberia
+Lituania,536.38,2006,Lithuania
+Luxemburgo,728.71,2006,Luxembourg
+Letonia,431.79,2006,Latvia
+Libia,307.03,2006,Libya
+Marruecos,69.35,2006,Morocco
+Moldavia,118.53,2006,Moldova
+Madagascar,8.0,2006,Madagascar
+Macedonia del Norte,127.82,2006,North Macedonia
+Malí,8.65,2006,Mali
+Mauritania,10.5,2006,Mauritania
+Malta,638.53,2006,Malta
+Mauricio,107.32,2006,Mauritius
+Malaui,5.06,2006,Malawi
+México,224.17,2006,Mexico
+Malasia,295.19,2006,Malaysia
+Mozambique,9.16,2006,Mozambique
+Nigeria,19.05,2006,Nigeria
+Nicaragua,48.35,2006,Nicaragua
+Países Bajos,507.08,2006,Netherlands
+Noruega,555.42,2006,Norway
+Nueva Zelanda,637.28,2006,New Zealand
+Omán,191.01,2006,Oman
+Panamá,101.17,2006,Panama
+Perú,51.08,2006,Peru
+Filipinas,33.67,2006,Philippines
+Pakistán,11.75,2006,Pakistan
+Polonia,418.72,2006,Poland
+Estado de Palestina,56.48,2006,State of Palestine
+Paraguay,77.77,2006,Paraguay
+Catar,389.46,2006,Taste
+Rumanía,179.27,2006,Romania
+Serbia,224.96,2006,Serbia
+Rusia,228.85,2006,Russia
+Arabia Saudita,176.67,2006,Saudi Arabia
+Sudán,2.43,2006,Sudan
+Suecia,515.18,2006,Sweden
+Singapur,149.2,2006,Singapore
+Eslovenia,528.0,2006,Slovenia
+Eslovaquia,288.66,2006,Slovakia
+Senegal,34.35,2006,Senegal
+Surinam,199.41,2006,Surinam
+El Salvador,30.99,2006,El Salvador
+Siria,190.34,2006,Syria
+Togo,24.62,2006,Togo
+Tailandia,133.79,2006,Thailand
+Túnez,98.08,2006,Tunisia
+Türkiye,130.22,2006,Türkiye
+Trinidad y Tobago,267.08,2006,Trinidad and Tobago
+Taiwan,292.77,2006,Taiwan
+Tanzania,2.34,2006,Tanzania
+Ucrania,147.68,2006,Ukraine
+Uganda,8.81,2006,Uganda
+Uruguay,184.34,2006,Uruguay
+Venezuela,131.77,2006,Venezuela
+Viet Nam,7.46,2006,Vietnam
+Yemen,26.72,2006,Yemen
+Sudáfrica,151.56,2006,South Africa
+Zambia,31.49,2006,Zambia
+Zimbabue,57.45,2006,Zimbabwe
+España,595.02,2007,Spain
+Alemania,535.42,2007,Germany
+Reino Unido,574.19,2007,United Kingdom
+Francia,578.58,2007,France
+Italia,684.18,2007,Italy
+Portugal,542.67,2007,Portugal
+Estados Unidos,825.61,2007,USA
+Japón,592.65,2007,Japan
+China,32.99,2007,China
+Emiratos Árabes Unidos,193.03,2007,United Arab Emirates
+Afganistán,28.38,2007,Afghanistan
+Albania,111.23,2007,Albania
+Angola,23.43,2007,Angola
+Argentina,196.64,2007,Argentina
+Austria,557.05,2007,Austria
+Australia,681.39,2007,Australia
+Azerbaiyán,87.53,2007,Azerbaijan
+Bosnia y Herzegovina,175.35,2007,Bosnia and Herzegovina
+Barbados,340.58,2007,Barbados
+Bangladés,3.03,2007,Bangladesh
+Bélgica,536.08,2007,Belgium
+Burkina Faso,10.06,2007,Burkina Faso
+Bulgaria,314.84,2007,Bulgaria
+Baréin,347.95,2007,Bahrain
+Burundi,5.64,2007,Burundi
+Benin,18.54,2007,Benin
+Brunéi,262.16,2007,Brunei
+Bolivia,45.65,2007,Bolivia
+Brasil,135.35,2007,Brazil
+Bahamas,353.12,2007,Bahamas
+Botsuana,95.22,2007,Botswana
+Bielorrusia,264.51,2007,Belarus
+Belice,90.3,2007,Belize
+Canadá,610.27,2007,Canada
+República Democrática del Congo,26.99,2007,Democratic Republic of the Congo
+Suiza,573.74,2007,Swiss
+Costa de Marfil,33.88,2007,Ivory Coast
+Chile,163.03,2007,Chili
+Camerún,13.68,2007,Cameroon
+Colombia,77.62,2007,Colombia
+Costa Rica,159.06,2007,Costa Rica
+Cuba,37.03,2007,Cuba
+Chipre,685.27,2007,Cyprus
+Chequia,476.73,2007,Czechia
+Dinamarca,478.65,2007,Denmark
+República Dominicana,125.14,2007,Dominican Republic
+Argelia,97.82,2007,Algeria
+Ecuador,97.82,2007,Ecuador
+Estonia,454.48,2007,Estonia
+Egipto,44.17,2007,Egypt
+Etiopía,1.77,2007,Ethiopia
+Finlandia,485.55,2007,Finland
+Georgia,118.44,2007,Georgia
+Ghana,24.11,2007,Ghana
+Grecia,549.82,2007,Greece
+Guatemala,87.23,2007,Guatemala
+Hong Kong,74.95,2007,Hong Kong
+Honduras,15.62,2007,Honduras
+Croacia,385.19,2007,Croatia
+Haití,7.68,2007,Haiti
+Hungría,345.83,2007,Hungary
+Indonesia,56.41,2007,Indonesia
+Irlanda,499.98,2007,Ireland
+Israel,304.48,2007,Israel
+India,11.0,2007,India
+Irak,82.25,2007,Iraq
+Irán,111.98,2007,Iran
+Islandia,763.97,2007,Iceland
+Jamaica,60.74,2007,Jamaica
+Jordania,98.56,2007,Jordan
+Kenia,20.86,2007,Kenya
+Kirguistán,103.09,2007,Kyrgyzstan
+Corea del Sur,337.44,2007,South Korea
+Kuwait,525.26,2007,Kuwait
+Kazajistán,169.57,2007,Kazakhstan
+Líbano,107.07,2007,Lebanon
+Sri Lanka,46.37,2007,Sri Lanka
+Liberia,16.18,2007,Liberia
+Lituania,544.7,2007,Lithuania
+Luxemburgo,735.84,2007,Luxembourg
+Letonia,476.82,2007,Latvia
+Libia,311.42,2007,Libya
+Marruecos,72.87,2007,Morocco
+Moldavia,127.32,2007,Moldova
+Madagascar,14.56,2007,Madagascar
+Macedonia del Norte,135.74,2007,North Macedonia
+Malí,8.85,2007,Mali
+Mauritania,10.54,2007,Mauritania
+Malta,652.23,2007,Malta
+Mauricio,113.88,2007,Mauritius
+Malaui,6.51,2007,Malawi
+México,236.16,2007,Mexico
+Malasia,311.35,2007,Malaysia
+Mozambique,9.83,2007,Mozambique
+Nigeria,18.71,2007,Nigeria
+Nicaragua,51.45,2007,Nicaragua
+Países Bajos,516.57,2007,Netherlands
+Noruega,568.48,2007,Norway
+Nueva Zelanda,642.92,2007,New Zealand
+Omán,194.42,2007,Oman
+Panamá,105.79,2007,Panama
+Perú,52.72,2007,Peru
+Filipinas,63.81,2007,Philippines
+Pakistán,12.0,2007,Pakistan
+Polonia,454.09,2007,Poland
+Estado de Palestina,37.11,2007,State of Palestine
+Paraguay,81.51,2007,Paraguay
+Catar,399.31,2007,Taste
+Rumanía,202.42,2007,Romania
+Serbia,221.51,2007,Serbia
+Rusia,249.67,2007,Russia
+Arabia Saudita,184.25,2007,Saudi Arabia
+Sudán,2.42,2007,Sudan
+Suecia,519.99,2007,Sweden
+Singapur,154.06,2007,Singapore
+Eslovenia,549.17,2007,Slovenia
+Eslovaquia,312.31,2007,Slovakia
+Senegal,34.31,2007,Senegal
+Surinam,222.18,2007,Surinam
+El Salvador,32.11,2007,El Salvador
+Siria,198.68,2007,Syria
+Togo,24.73,2007,Togo
+Tailandia,138.92,2007,Thailand
+Túnez,101.96,2007,Tunisia
+Türkiye,136.75,2007,Türkiye
+Trinidad y Tobago,269.11,2007,Trinidad and Tobago
+Taiwan,292.53,2007,Taiwan
+Tanzania,4.05,2007,Tanzania
+Ucrania,156.41,2007,Ukraine
+Uganda,10.98,2007,Uganda
+Uruguay,192.02,2007,Uruguay
+Venezuela,148.28,2007,Venezuela
+Viet Nam,10.54,2007,Vietnam
+Yemen,27.72,2007,Yemen
+Sudáfrica,158.39,2007,South Africa
+Zambia,22.58,2007,Zambia
+Zimbabue,58.14,2007,Zimbabwe
+España,597.18,2008,Spain
+Alemania,538.77,2008,Germany
+Reino Unido,572.8,2008,United Kingdom
+Francia,578.27,2008,France
+Italia,688.21,2008,Italy
+Portugal,545.01,2008,Portugal
+Estados Unidos,821.5,2008,USA
+Japón,591.49,2008,Japan
+China,38.4,2008,China
+Emiratos Árabes Unidos,216.68,2008,United Arab Emirates
+Afganistán,29.53,2008,Afghanistan
+Albania,119.37,2008,Albania
+Angola,31.81,2008,Angola
+Argentina,212.85,2008,Argentina
+Austria,561.01,2008,Austria
+Australia,685.84,2008,Australia
+Azerbaiyán,94.7,2008,Azerbaijan
+Bosnia y Herzegovina,190.69,2008,Bosnia and Herzegovina
+Barbados,350.18,2008,Barbados
+Bangladés,3.02,2008,Bangladesh
+Bélgica,541.03,2008,Belgium
+Burkina Faso,10.16,2008,Burkina Faso
+Bulgaria,360.25,2008,Bulgaria
+Baréin,357.0,2008,Bahrain
+Burundi,5.88,2008,Burundi
+Benin,20.7,2008,Benin
+Brunéi,282.67,2008,Brunei
+Bolivia,50.13,2008,Bolivia
+Brasil,143.78,2008,Brazil
+Bahamas,356.73,2008,Bahamas
+Botsuana,102.41,2008,Botswana
+Bielorrusia,279.78,2008,Belarus
+Belice,94.46,2008,Belize
+Canadá,617.19,2008,Canada
+República Democrática del Congo,26.24,2008,Democratic Republic of the Congo
+Suiza,569.37,2008,Swiss
+Costa de Marfil,35.0,2008,Ivory Coast
+Chile,171.34,2008,Chili
+Camerún,14.0,2008,Cameroon
+Colombia,82.81,2008,Colombia
+Costa Rica,169.85,2008,Costa Rica
+Cuba,37.37,2008,Cuba
+Chipre,713.99,2008,Cyprus
+Chequia,492.43,2008,Czechia
+Dinamarca,480.09,2008,Denmark
+República Dominicana,132.22,2008,Dominican Republic
+Argelia,102.48,2008,Algeria
+Ecuador,103.07,2008,Ecuador
+Estonia,478.69,2008,Estonia
+Egipto,45.96,2008,Egypt
+Etiopía,1.75,2008,Ethiopia
+Finlandia,477.39,2008,Finland
+Georgia,136.36,2008,Georgia
+Ghana,32.16,2008,Ghana
+Grecia,571.5,2008,Greece
+Guatemala,93.45,2008,Guatemala
+Hong Kong,76.11,2008,Hong Kong
+Honduras,15.54,2008,Honduras
+Croacia,399.45,2008,Croatia
+Haití,7.76,2008,Haiti
+Hungría,351.84,2008,Hungary
+Indonesia,60.61,2008,Indonesia
+Irlanda,503.3,2008,Ireland
+Israel,312.47,2008,Israel
+India,12.07,2008,India
+Irak,82.16,2008,Iraq
+Irán,116.24,2008,Iran
+Islandia,764.01,2008,Iceland
+Jamaica,63.13,2008,Jamaica
+Jordania,105.53,2008,Jordan
+Kenia,21.88,2008,Kenya
+Kirguistán,120.06,2008,Kyrgyzstan
+Corea del Sur,342.35,2008,South Korea
+Kuwait,477.1,2008,Kuwait
+Kazajistán,196.51,2008,Kazakhstan
+Líbano,108.84,2008,Lebanon
+Sri Lanka,46.38,2008,Sri Lanka
+Liberia,14.14,2008,Liberia
+Lituania,576.37,2008,Lithuania
+Luxemburgo,739.61,2008,Luxembourg
+Letonia,496.19,2008,Latvia
+Libia,311.22,2008,Libya
+Marruecos,76.75,2008,Morocco
+Moldavia,141.22,2008,Moldova
+Madagascar,26.76,2008,Madagascar
+Macedonia del Norte,143.64,2008,North Macedonia
+Malí,8.9,2008,Mali
+Mauritania,10.58,2008,Mauritania
+Malta,659.49,2008,Malta
+Mauricio,121.88,2008,Mauritius
+Malaui,8.29,2008,Malawi
+México,253.5,2008,Mexico
+Malasia,327.18,2008,Malaysia
+Mozambique,9.56,2008,Mozambique
+Nigeria,18.56,2008,Nigeria
+Nicaragua,53.42,2008,Nicaragua
+Países Bajos,524.3,2008,Netherlands
+Noruega,571.76,2008,Norway
+Nueva Zelanda,643.36,2008,New Zealand
+Omán,219.39,2008,Oman
+Panamá,108.25,2008,Panama
+Perú,55.85,2008,Peru
+Filipinas,32.33,2008,Philippines
+Pakistán,12.42,2008,Pakistan
+Polonia,498.38,2008,Poland
+Estado de Palestina,44.23,2008,State of Palestine
+Paraguay,85.75,2008,Paraguay
+Catar,401.54,2008,Taste
+Rumanía,230.62,2008,Romania
+Serbia,224.9,2008,Serbia
+Rusia,269.65,2008,Russia
+Arabia Saudita,190.45,2008,Saudi Arabia
+Sudán,2.36,2008,Sudan
+Suecia,518.89,2008,Sweden
+Singapur,154.69,2008,Singapore
+Eslovenia,562.23,2008,Slovenia
+Eslovaquia,338.88,2008,Slovakia
+Senegal,37.32,2008,Senegal
+Surinam,244.72,2008,Surinam
+El Salvador,32.84,2008,El Salvador
+Siria,205.53,2008,Syria
+Togo,24.18,2008,Togo
+Tailandia,144.99,2008,Thailand
+Túnez,113.1,2008,Tunisia
+Türkiye,142.5,2008,Türkiye
+Trinidad y Tobago,270.17,2008,Trinidad and Tobago
+Taiwan,289.77,2008,Taiwan
+Tanzania,7.68,2008,Tanzania
+Ucrania,169.07,2008,Ukraine
+Uganda,10.95,2008,Uganda
+Uruguay,191.79,2008,Uruguay
+Venezuela,173.9,2008,Venezuela
+Viet Nam,15.17,2008,Vietnam
+Yemen,27.95,2008,Yemen
+Sudáfrica,160.55,2008,South Africa
+Zambia,16.96,2008,Zambia
+Zimbabue,58.58,2008,Zimbabwe
+España,589.18,2009,Spain
+Alemania,545.6,2009,Germany
+Reino Unido,563.39,2009,United Kingdom
+Francia,579.01,2009,France
+Italia,690.45,2009,Italy
+Portugal,549.49,2009,Portugal
+Estados Unidos,811.59,2009,USA
+Japón,590.55,2009,Japan
+China,47.06,2009,China
+Emiratos Árabes Unidos,210.95,2009,United Arab Emirates
+Afganistán,31.52,2009,Afghanistan
+Albania,125.99,2009,Albania
+Angola,31.1,2009,Angola
+Argentina,223.13,2009,Argentina
+Austria,569.71,2009,Austria
+Australia,688.28,2009,Australia
+Azerbaiyán,100.76,2009,Azerbaijan
+Bosnia y Herzegovina,198.75,2009,Bosnia and Herzegovina
+Barbados,352.52,2009,Barbados
+Bangladés,3.1,2009,Bangladesh
+Bélgica,544.59,2009,Belgium
+Burkina Faso,10.25,2009,Burkina Faso
+Bulgaria,382.93,2009,Bulgaria
+Baréin,358.09,2009,Bahrain
+Burundi,5.59,2009,Burundi
+Benin,20.93,2009,Benin
+Brunéi,428.41,2009,Brunei
+Bolivia,52.05,2009,Bolivia
+Brasil,153.58,2009,Brazil
+Bahamas,351.59,2009,Bahamas
+Botsuana,110.62,2009,Botswana
+Bielorrusia,302.99,2009,Belarus
+Belice,92.06,2009,Belize
+Canadá,618.26,2009,Canada
+República Democrática del Congo,25.47,2009,Democratic Republic of the Congo
+Suiza,566.12,2009,Swiss
+Costa de Marfil,35.41,2009,Ivory Coast
+Chile,175.7,2009,Chili
+Camerún,14.13,2009,Cameroon
+Colombia,86.5,2009,Colombia
+Costa Rica,173.07,2009,Costa Rica
+Cuba,37.89,2009,Cuba
+Chipre,719.05,2009,Cyprus
+Chequia,491.3,2009,Czechia
+Dinamarca,477.71,2009,Denmark
+República Dominicana,135.82,2009,Dominican Republic
+Argelia,109.08,2009,Algeria
+Ecuador,106.73,2009,Ecuador
+Estonia,473.19,2009,Estonia
+Egipto,48.67,2009,Egypt
+Etiopía,1.69,2009,Ethiopia
+Finlandia,474.99,2009,Finland
+Georgia,144.71,2009,Georgia
+Ghana,28.56,2009,Ghana
+Grecia,581.13,2009,Greece
+Guatemala,97.88,2009,Guatemala
+Hong Kong,77.04,2009,Hong Kong
+Honduras,15.34,2009,Honduras
+Croacia,398.52,2009,Croatia
+Haití,7.22,2009,Haiti
+Hungría,347.9,2009,Hungary
+Indonesia,62.18,2009,Indonesia
+Irlanda,493.77,2009,Ireland
+Israel,313.45,2009,Israel
+India,13.22,2009,India
+Irak,81.92,2009,Iraq
+Irán,120.1,2009,Iran
+Islandia,758.74,2009,Iceland
+Jamaica,62.92,2009,Jamaica
+Jordania,114.6,2009,Jordan
+Kenia,23.76,2009,Kenya
+Kirguistán,137.06,2009,Kyrgyzstan
+Corea del Sur,351.36,2009,South Korea
+Kuwait,498.38,2009,Kuwait
+Kazajistán,196.51,2009,Kazakhstan
+Líbano,108.87,2009,Lebanon
+Sri Lanka,46.84,2009,Sri Lanka
+Liberia,13.85,2009,Liberia
+Lituania,590.48,2009,Lithuania
+Luxemburgo,735.74,2009,Luxembourg
+Letonia,487.89,2009,Latvia
+Libia,310.48,2009,Libya
+Marruecos,81.67,2009,Morocco
+Moldavia,148.13,2009,Moldova
+Madagascar,25.98,2009,Madagascar
+Macedonia del Norte,154.28,2009,North Macedonia
+Malí,9.0,2009,Mali
+Mauritania,10.62,2009,Mauritania
+Malta,664.21,2009,Malta
+Mauricio,128.74,2009,Mauritius
+Malaui,8.12,2009,Malawi
+México,262.69,2009,Mexico
+Malasia,342.03,2009,Malaysia
+Mozambique,12.06,2009,Mozambique
+Nigeria,18.33,2009,Nigeria
+Nicaragua,61.21,2009,Nicaragua
+Países Bajos,525.87,2009,Netherlands
+Noruega,574.29,2009,Norway
+Nueva Zelanda,645.99,2009,New Zealand
+Omán,215.05,2009,Oman
+Panamá,113.83,2009,Panama
+Perú,58.57,2009,Peru
+Filipinas,32.98,2009,Philippines
+Pakistán,12.87,2009,Pakistan
+Polonia,513.38,2009,Poland
+Estado de Palestina,55.07,2009,State of Palestine
+Paraguay,90.23,2009,Paraguay
+Catar,408.79,2009,Taste
+Rumanía,243.81,2009,Romania
+Serbia,247.58,2009,Serbia
+Rusia,276.95,2009,Russia
+Arabia Saudita,197.98,2009,Saudi Arabia
+Sudán,2.38,2009,Sudan
+Suecia,516.99,2009,Sweden
+Singapur,156.04,2009,Singapore
+Eslovenia,565.12,2009,Slovenia
+Eslovaquia,350.25,2009,Slovakia
+Senegal,37.54,2009,Senegal
+Surinam,267.05,2009,Surinam
+El Salvador,33.07,2009,El Salvador
+Siria,213.83,2009,Syria
+Togo,23.66,2009,Togo
+Tailandia,150.82,2009,Thailand
+Túnez,115.95,2009,Tunisia
+Türkiye,146.23,2009,Türkiye
+Trinidad y Tobago,271.01,2009,Trinidad and Tobago
+Taiwan,290.6,2009,Taiwan
+Tanzania,7.58,2009,Tanzania
+Ucrania,171.81,2009,Ukraine
+Uganda,12.05,2009,Uganda
+Uruguay,197.75,2009,Uruguay
+Venezuela,169.89,2009,Venezuela
+Viet Nam,16.19,2009,Vietnam
+Yemen,28.19,2009,Yemen
+Sudáfrica,162.3,2009,South Africa
+Zambia,22.38,2009,Zambia
+Zimbabue,58.95,2009,Zimbabwe
+España,589.56,2010,Spain
+Alemania,564.21,2010,Germany
+Reino Unido,562.95,2010,United Kingdom
+Francia,580.87,2010,France
+Italia,694.76,2010,Italy
+Portugal,551.7,2010,Portugal
+Estados Unidos,802.44,2010,USA
+Japón,590.63,2010,Japan
+China,58.18,2010,China
+Emiratos Árabes Unidos,206.68,2010,United Arab Emirates
+Afganistán,33.74,2010,Afghanistan
+Albania,132.79,2010,Albania
+Angola,30.82,2010,Angola
+Argentina,248.01,2010,Argentina
+Austria,578.73,2010,Austria
+Australia,694.63,2010,Australia
+Azerbaiyán,105.77,2010,Azerbaijan
+Bosnia y Herzegovina,209.37,2010,Bosnia and Herzegovina
+Barbados,353.57,2010,Barbados
+Bangladés,3.36,2010,Bangladesh
+Bélgica,549.08,2010,Belgium
+Burkina Faso,10.32,2010,Burkina Faso
+Bulgaria,401.66,2010,Bulgaria
+Baréin,360.64,2010,Bahrain
+Burundi,5.55,2010,Burundi
+Benin,21.13,2010,Benin
+Brunéi,286.38,2010,Brunei
+Bolivia,53.82,2010,Bolivia
+Brasil,164.88,2010,Brazil
+Bahamas,353.28,2010,Bahamas
+Botsuana,136.71,2010,Botswana
+Bielorrusia,321.1,2010,Belarus
+Belice,90.06,2010,Belize
+Canadá,624.33,2010,Canada
+República Democrática del Congo,24.73,2010,Democratic Republic of the Congo
+Suiza,569.64,2010,Swiss
+Costa de Marfil,36.42,2010,Ivory Coast
+Chile,186.94,2010,Chili
+Camerún,14.29,2010,Cameroon
+Colombia,89.57,2010,Colombia
+Costa Rica,183.99,2010,Costa Rica
+Cuba,38.5,2010,Cuba
+Chipre,699.13,2010,Cyprus
+Chequia,495.58,2010,Czechia
+Dinamarca,479.08,2010,Denmark
+República Dominicana,140.84,2010,Dominican Republic
+Argelia,110.65,2010,Algeria
+Ecuador,113.54,2010,Ecuador
+Estonia,479.9,2010,Estonia
+Egipto,53.53,2010,Egypt
+Etiopía,1.67,2010,Ethiopia
+Finlandia,480.09,2010,Finland
+Georgia,153.72,2010,Georgia
+Ghana,27.2,2010,Ghana
+Grecia,590.01,2010,Greece
+Guatemala,101.73,2010,Guatemala
+Hong Kong,79.69,2010,Hong Kong
+Honduras,15.27,2010,Honduras
+Croacia,393.01,2010,Croatia
+Haití,7.45,2010,Haiti
+Hungría,345.8,2010,Hungary
+Indonesia,66.61,2010,Indonesia
+Irlanda,481.27,2010,Ireland
+Israel,321.36,2010,Israel
+India,14.47,2010,India
+Irak,86.88,2010,Iraq
+Irán,123.8,2010,Iran
+Islandia,763.07,2010,Iceland
+Jamaica,63.43,2010,Jamaica
+Jordania,116.14,2010,Jordan
+Kenia,25.03,2010,Kenya
+Kirguistán,157.44,2010,Kyrgyzstan
+Corea del Sur,362.07,2010,South Korea
+Kuwait,492.85,2010,Kuwait
+Kazajistán,219.28,2010,Kazakhstan
+Líbano,109.29,2010,Lebanon
+Sri Lanka,48.93,2010,Sri Lanka
+Liberia,13.88,2010,Liberia
+Lituania,602.39,2010,Lithuania
+Luxemburgo,732.76,2010,Luxembourg
+Letonia,343.98,2010,Latvia
+Libia,351.27,2010,Libya
+Marruecos,85.75,2010,Morocco
+Moldavia,156.42,2010,Moldova
+Madagascar,25.61,2010,Madagascar
+Macedonia del Norte,168.29,2010,North Macedonia
+Malí,9.41,2010,Mali
+Mauritania,10.65,2010,Mauritania
+Malta,677.13,2010,Malta
+Mauricio,136.45,2010,Mauritius
+Malaui,8.02,2010,Malawi
+México,265.62,2010,Mexico
+Malasia,358.64,2010,Malaysia
+Mozambique,13.39,2010,Mozambique
+Nigeria,18.54,2010,Nigeria
+Nicaragua,66.58,2010,Nicaragua
+Países Bajos,529.3,2010,Netherlands
+Noruega,580.45,2010,Norway
+Nueva Zelanda,637.95,2010,New Zealand
+Omán,226.82,2010,Oman
+Panamá,119.71,2010,Panama
+Perú,62.04,2010,Peru
+Filipinas,33.85,2010,Philippines
+Pakistán,13.1,2010,Pakistan
+Polonia,537.51,2010,Poland
+Estado de Palestina,54.93,2010,State of Palestine
+Paraguay,94.78,2010,Paraguay
+Catar,425.66,2010,Taste
+Rumanía,248.92,2010,Romania
+Serbia,237.92,2010,Serbia
+Rusia,284.63,2010,Russia
+Arabia Saudita,203.1,2010,Saudi Arabia
+Sudán,2.34,2010,Sudan
+Suecia,517.76,2010,Sweden
+Singapur,157.11,2010,Singapore
+Eslovenia,566.07,2010,Slovenia
+Eslovaquia,365.51,2010,Slovakia
+Senegal,37.78,2010,Senegal
+Surinam,286.57,2010,Surinam
+El Salvador,33.45,2010,El Salvador
+Siria,227.64,2010,Syria
+Togo,23.47,2010,Togo
+Tailandia,157.75,2010,Thailand
+Túnez,118.33,2010,Tunisia
+Türkiye,152.82,2010,Türkiye
+Trinidad y Tobago,271.84,2010,Trinidad and Tobago
+Taiwan,294.71,2010,Taiwan
+Tanzania,7.45,2010,Tanzania
+Ucrania,178.25,2010,Ukraine
+Uganda,11.99,2010,Uganda
+Uruguay,199.74,2010,Uruguay
+Venezuela,172.07,2010,Venezuela
+Viet Nam,17.46,2010,Vietnam
+Yemen,28.37,2010,Yemen
+Sudáfrica,158.67,2010,South Africa
+Zambia,22.48,2010,Zambia
+Zimbabue,60.53,2010,Zimbabwe
+España,589.43,2011,Spain
+Alemania,572.45,2011,Germany
+Reino Unido,561.18,2011,United Kingdom
+Francia,583.16,2011,France
+Italia,699.89,2011,Italy
+Portugal,556.21,2011,Portugal
+Estados Unidos,798.72,2011,USA
+Japón,590.73,2011,Japan
+China,69.44,2011,China
+Emiratos Árabes Unidos,215.78,2011,United Arab Emirates
+Afganistán,35.37,2011,Afghanistan
+Albania,130.54,2011,Albania
+Angola,30.5,2011,Angola
+Argentina,265.6,2011,Argentina
+Austria,586.34,2011,Austria
+Australia,674.45,2011,Australia
+Azerbaiyán,110.75,2011,Azerbaijan
+Bosnia y Herzegovina,212.07,2011,Bosnia and Herzegovina
+Barbados,359.43,2011,Barbados
+Bangladés,3.55,2011,Bangladesh
+Bélgica,554.15,2011,Belgium
+Burkina Faso,12.0,2011,Burkina Faso
+Bulgaria,418.3,2011,Bulgaria
+Baréin,388.97,2011,Bahrain
+Burundi,5.56,2011,Burundi
+Benin,20.9,2011,Benin
+Brunéi,366.92,2011,Brunei
+Bolivia,56.97,2011,Bolivia
+Brasil,176.95,2011,Brazil
+Bahamas,352.11,2011,Bahamas
+Botsuana,133.44,2011,Botswana
+Bielorrusia,337.22,2011,Belarus
+Belice,92.99,2011,Belize
+Canadá,629.48,2011,Canada
+República Democrática del Congo,24.51,2011,Democratic Republic of the Congo
+Suiza,576.64,2011,Swiss
+Costa de Marfil,36.81,2011,Ivory Coast
+Chile,199.95,2011,Chili
+Camerún,14.48,2011,Cameroon
+Colombia,95.15,2011,Colombia
+Costa Rica,192.84,2011,Costa Rica
+Cuba,39.2,2011,Cuba
+Chipre,686.14,2011,Cyprus
+Chequia,503.07,2011,Czechia
+Dinamarca,480.6,2011,Denmark
+República Dominicana,142.9,2011,Dominican Republic
+Argelia,112.48,2011,Algeria
+Ecuador,120.77,2011,Ecuador
+Estonia,499.92,2011,Estonia
+Egipto,56.2,2011,Egypt
+Etiopía,1.7,2011,Ethiopia
+Finlandia,486.8,2011,Finland
+Georgia,165.64,2011,Georgia
+Ghana,27.97,2011,Ghana
+Grecia,590.99,2011,Greece
+Guatemala,104.85,2011,Guatemala
+Hong Kong,82.14,2011,Hong Kong
+Honduras,15.56,2011,Honduras
+Croacia,394.09,2011,Croatia
+Haití,7.56,2011,Haiti
+Hungría,346.15,2011,Hungary
+Indonesia,69.27,2011,Indonesia
+Irlanda,481.29,2011,Ireland
+Israel,329.98,2011,Israel
+India,15.99,2011,India
+Irak,96.52,2011,Iraq
+Irán,137.68,2011,Iran
+Islandia,745.66,2011,Iceland
+Jamaica,64.76,2011,Jamaica
+Jordania,132.35,2011,Jordan
+Kenia,25.78,2011,Kenya
+Kirguistán,173.38,2011,Kyrgyzstan
+Corea del Sur,369.21,2011,South Korea
+Kuwait,468.01,2011,Kuwait
+Kazajistán,245.59,2011,Kazakhstan
+Líbano,109.63,2011,Lebanon
+Sri Lanka,53.99,2011,Sri Lanka
+Liberia,13.94,2011,Liberia
+Lituania,620.34,2011,Lithuania
+Luxemburgo,733.81,2011,Luxembourg
+Letonia,337.5,2011,Latvia
+Libia,376.35,2011,Libya
+Marruecos,89.64,2011,Morocco
+Moldavia,165.76,2011,Moldova
+Madagascar,25.73,2011,Madagascar
+Macedonia del Norte,169.08,2011,North Macedonia
+Malí,9.78,2011,Mali
+Mauritania,10.69,2011,Mauritania
+Malta,687.35,2011,Malta
+Mauricio,143.77,2011,Mauritius
+Malaui,7.98,2011,Malawi
+México,274.5,2011,Mexico
+Malasia,375.06,2011,Malaysia
+Mozambique,13.4,2011,Mozambique
+Nigeria,18.73,2011,Nigeria
+Nicaragua,70.55,2011,Nicaragua
+Países Bajos,533.45,2011,Netherlands
+Noruega,587.66,2011,Norway
+Nueva Zelanda,641.36,2011,New Zealand
+Omán,224.58,2011,Oman
+Panamá,123.0,2011,Panama
+Perú,65.88,2011,Peru
+Filipinas,34.4,2011,Philippines
+Pakistán,13.74,2011,Pakistan
+Polonia,558.35,2011,Poland
+Estado de Palestina,64.0,2011,State of Palestine
+Paraguay,98.74,2011,Paraguay
+Catar,461.63,2011,Taste
+Rumanía,252.39,2011,Romania
+Serbia,255.77,2011,Serbia
+Rusia,299.62,2011,Russia
+Arabia Saudita,210.43,2011,Saudi Arabia
+Sudán,2.94,2011,Sudan
+Suecia,523.37,2011,Sweden
+Singapur,156.28,2011,Singapore
+Eslovenia,567.49,2011,Slovenia
+Eslovaquia,380.81,2011,Slovakia
+Senegal,41.23,2011,Senegal
+Surinam,295.92,2011,Surinam
+El Salvador,34.81,2011,El Salvador
+Siria,230.79,2011,Syria
+Togo,23.42,2011,Togo
+Tailandia,170.81,2011,Thailand
+Túnez,117.93,2011,Tunisia
+Türkiye,161.42,2011,Türkiye
+Trinidad y Tobago,273.95,2011,Trinidad and Tobago
+Taiwan,301.53,2011,Taiwan
+Tanzania,7.44,2011,Tanzania
+Ucrania,181.7,2011,Ukraine
+Uganda,12.05,2011,Uganda
+Uruguay,214.33,2011,Uruguay
+Venezuela,170.57,2011,Venezuela
+Viet Nam,19.24,2011,Vietnam
+Yemen,29.0,2011,Yemen
+Sudáfrica,160.95,2011,South Africa
+Zambia,22.43,2011,Zambia
+Zimbabue,62.61,2011,Zimbabwe
+España,588.11,2012,Spain
+Alemania,577.94,2012,Germany
+Reino Unido,559.59,2012,United Kingdom
+Francia,581.37,2012,France
+Italia,696.78,2012,Italy
+Portugal,552.84,2012,Portugal
+Estados Unidos,800.95,2012,USA
+Japón,596.82,2012,Japan
+China,80.66,2012,China
+Emiratos Árabes Unidos,222.97,2012,United Arab Emirates
+Afganistán,49.01,2012,Afghanistan
+Albania,125.18,2012,Albania
+Angola,30.57,2012,Angola
+Argentina,275.01,2012,Argentina
+Austria,592.77,2012,Austria
+Australia,699.25,2012,Australia
+Azerbaiyán,119.52,2012,Azerbaijan
+Bosnia y Herzegovina,177.89,2012,Bosnia and Herzegovina
+Barbados,361.24,2012,Barbados
+Bangladés,3.68,2012,Bangladesh
+Bélgica,555.22,2012,Belgium
+Burkina Faso,12.29,2012,Burkina Faso
+Bulgaria,443.82,2012,Bulgaria
+Baréin,404.7,2012,Bahrain
+Burundi,5.96,2012,Burundi
+Benin,21.16,2012,Benin
+Brunéi,586.14,2012,Brunei
+Bolivia,60.13,2012,Bolivia
+Brasil,188.85,2012,Brazil
+Bahamas,351.07,2012,Bahamas
+Botsuana,150.96,2012,Botswana
+Bielorrusia,337.95,2012,Belarus
+Belice,112.86,2012,Belize
+Canadá,625.26,2012,Canada
+República Democrática del Congo,24.51,2012,Democratic Republic of the Congo
+Suiza,583.49,2012,Swiss
+Costa de Marfil,36.84,2012,Ivory Coast
+Chile,214.58,2012,Chili
+Camerún,14.9,2012,Cameroon
+Colombia,100.88,2012,Colombia
+Costa Rica,202.51,2012,Costa Rica
+Cuba,39.55,2012,Cuba
+Chipre,686.44,2012,Cyprus
+Chequia,513.97,2012,Czechia
+Dinamarca,482.81,2012,Denmark
+República Dominicana,148.06,2012,Dominican Republic
+Argelia,120.9,2012,Algeria
+Ecuador,126.48,2012,Ecuador
+Estonia,526.06,2012,Estonia
+Egipto,56.59,2012,Egypt
+Etiopía,1.72,2012,Ethiopia
+Finlandia,489.6,2012,Finland
+Georgia,214.76,2012,Georgia
+Ghana,28.8,2012,Ghana
+Grecia,591.94,2012,Greece
+Guatemala,107.16,2012,Guatemala
+Hong Kong,84.65,2012,Hong Kong
+Honduras,16.11,2012,Honduras
+Croacia,376.32,2012,Croatia
+Haití,7.64,2012,Haiti
+Hungría,349.43,2012,Hungary
+Indonesia,73.31,2012,Indonesia
+Irlanda,475.46,2012,Ireland
+Israel,333.53,2012,Israel
+India,17.75,2012,India
+Irak,102.54,2012,Iraq
+Irán,151.41,2012,Iran
+Islandia,753.42,2012,Iceland
+Jamaica,65.65,2012,Jamaica
+Jordania,136.44,2012,Jordan
+Kenia,26.94,2012,Kenya
+Kirguistán,192.7,2012,Kyrgyzstan
+Corea del Sur,375.9,2012,South Korea
+Kuwait,468.43,2012,Kuwait
+Kazajistán,248.27,2012,Kazakhstan
+Líbano,111.63,2012,Lebanon
+Sri Lanka,58.03,2012,Sri Lanka
+Liberia,13.78,2012,Liberia
+Lituania,640.55,2012,Lithuania
+Luxemburgo,736.24,2012,Luxembourg
+Letonia,345.69,2012,Latvia
+Libia,374.03,2012,Libya
+Marruecos,93.65,2012,Morocco
+Moldavia,176.89,2012,Moldova
+Madagascar,25.77,2012,Madagascar
+Macedonia del Norte,162.56,2012,North Macedonia
+Malí,10.03,2012,Mali
+Mauritania,10.42,2012,Mauritania
+Malta,703.77,2012,Malta
+Mauricio,152.97,2012,Mauritius
+Malaui,7.7,2012,Malawi
+México,282.0,2012,Mexico
+Malasia,392.16,2012,Malaysia
+Mozambique,13.67,2012,Mozambique
+Nigeria,18.9,2012,Nigeria
+Nicaragua,74.89,2012,Nicaragua
+Países Bajos,533.92,2012,Netherlands
+Noruega,594.7,2012,Norway
+Nueva Zelanda,653.82,2012,New Zealand
+Omán,223.57,2012,Oman
+Panamá,140.6,2012,Panama
+Perú,70.59,2012,Peru
+Filipinas,34.77,2012,Philippines
+Pakistán,14.84,2012,Pakistan
+Polonia,582.54,2012,Poland
+Estado de Palestina,72.65,2012,State of Palestine
+Paraguay,102.92,2012,Paraguay
+Catar,474.63,2012,Taste
+Rumanía,262.19,2012,Romania
+Serbia,261.66,2012,Serbia
+Rusia,316.8,2012,Russia
+Arabia Saudita,217.93,2012,Saudi Arabia
+Sudán,2.68,2012,Sudan
+Suecia,525.12,2012,Sweden
+Singapur,155.46,2012,Singapore
+Eslovenia,566.45,2012,Slovenia
+Eslovaquia,392.89,2012,Slovakia
+Senegal,43.43,2012,Senegal
+Surinam,306.67,2012,Surinam
+El Salvador,36.06,2012,El Salvador
+Siria,250.57,2012,Syria
+Togo,23.66,2012,Togo
+Tailandia,187.94,2012,Thailand
+Túnez,117.48,2012,Tunisia
+Türkiye,169.61,2012,Türkiye
+Trinidad y Tobago,273.61,2012,Trinidad and Tobago
+Taiwan,306.48,2012,Taiwan
+Tanzania,7.44,2012,Tanzania
+Ucrania,196.31,2012,Ukraine
+Uganda,12.29,2012,Uganda
+Uruguay,227.23,2012,Uruguay
+Venezuela,171.21,2012,Venezuela
+Viet Nam,20.72,2012,Vietnam
+Yemen,29.89,2012,Yemen
+Sudáfrica,163.93,2012,South Africa
+Zambia,22.38,2012,Zambia
+Zimbabue,62.02,2012,Zimbabwe
+España,583.82,2013,Spain
+Alemania,582.1,2013,Germany
+Reino Unido,566.7,2013,United Kingdom
+Francia,577.34,2013,France
+Italia,693.17,2013,Italy
+Portugal,550.86,2013,Portugal
+Estados Unidos,799.21,2013,USA
+Japón,601.72,2013,Japan
+China,93.11,2013,China
+Emiratos Árabes Unidos,232.83,2013,United Arab Emirates
+Afganistán,48.91,2013,Afghanistan
+Albania,142.66,2013,Albania
+Angola,30.71,2013,Angola
+Argentina,295.16,2013,Argentina
+Austria,596.59,2013,Austria
+Australia,705.46,2013,Australia
+Azerbaiyán,127.97,2013,Azerbaijan
+Bosnia y Herzegovina,195.1,2013,Bosnia and Herzegovina
+Barbados,371.02,2013,Barbados
+Bangladés,3.84,2013,Bangladesh
+Bélgica,558.19,2013,Belgium
+Burkina Faso,13.11,2013,Burkina Faso
+Bulgaria,466.6,2013,Bulgaria
+Baréin,418.78,2013,Bahrain
+Burundi,5.84,2013,Burundi
+Benin,21.57,2013,Benin
+Brunéi,637.08,2013,Brunei
+Bolivia,63.73,2013,Bolivia
+Brasil,199.63,2013,Brazil
+Bahamas,356.35,2013,Bahamas
+Botsuana,155.52,2013,Botswana
+Bielorrusia,342.05,2013,Belarus
+Belice,112.92,2013,Belize
+Canadá,636.64,2013,Canada
+República Democrática del Congo,24.26,2013,Democratic Republic of the Congo
+Suiza,585.56,2013,Swiss
+Costa de Marfil,37.09,2013,Ivory Coast
+Chile,227.83,2013,Chili
+Camerún,15.05,2013,Cameroon
+Colombia,104.43,2013,Colombia
+Costa Rica,208.01,2013,Costa Rica
+Cuba,40.98,2013,Cuba
+Chipre,682.68,2013,Cyprus
+Chequia,525.18,2013,Czechia
+Dinamarca,485.36,2013,Denmark
+República Dominicana,151.57,2013,Dominican Republic
+Argelia,126.25,2013,Algeria
+Ecuador,131.44,2013,Ecuador
+Estonia,551.14,2013,Estonia
+Egipto,57.38,2013,Egypt
+Etiopía,1.78,2013,Ethiopia
+Finlandia,490.29,2013,Finland
+Georgia,194.63,2013,Georgia
+Ghana,29.94,2013,Ghana
+Grecia,591.83,2013,Greece
+Guatemala,109.29,2013,Guatemala
+Hong Kong,87.76,2013,Hong Kong
+Honduras,16.66,2013,Honduras
+Croacia,379.92,2013,Croatia
+Haití,7.86,2013,Haiti
+Hungría,357.45,2013,Hungary
+Indonesia,77.91,2013,Indonesia
+Irlanda,480.4,2013,Ireland
+Israel,338.23,2013,Israel
+India,19.23,2013,India
+Irak,104.8,2013,Iraq
+Irán,164.62,2013,Iran
+Islandia,755.21,2013,Iceland
+Jamaica,66.72,2013,Jamaica
+Jordania,133.31,2013,Jordan
+Kenia,28.39,2013,Kenya
+Kirguistán,204.83,2013,Kyrgyzstan
+Corea del Sur,384.71,2013,South Korea
+Kuwait,475.52,2013,Kuwait
+Kazajistán,248.28,2013,Kazakhstan
+Líbano,107.43,2013,Lebanon
+Sri Lanka,60.5,2013,Sri Lanka
+Liberia,14.36,2013,Liberia
+Lituania,666.46,2013,Lithuania
+Luxemburgo,733.21,2013,Luxembourg
+Letonia,359.48,2013,Latvia
+Libia,395.15,2013,Libya
+Marruecos,97.3,2013,Morocco
+Moldavia,186.34,2013,Moldova
+Madagascar,26.28,2013,Madagascar
+Macedonia del Norte,186.33,2013,North Macedonia
+Malí,10.37,2013,Mali
+Mauritania,11.31,2013,Mauritania
+Malta,710.17,2013,Malta
+Mauricio,164.22,2013,Mauritius
+Malaui,7.71,2013,Malawi
+México,291.56,2013,Mexico
+Malasia,390.86,2013,Malaysia
+Mozambique,14.24,2013,Mozambique
+Nigeria,19.0,2013,Nigeria
+Nicaragua,74.21,2013,Nicaragua
+Países Bajos,547.08,2013,Netherlands
+Noruega,600.09,2013,Norway
+Nueva Zelanda,774.0,2013,New Zealand
+Omán,223.09,2013,Oman
+Panamá,144.22,2013,Panama
+Perú,74.92,2013,Peru
+Filipinas,26.49,2013,Philippines
+Pakistán,15.56,2013,Pakistan
+Polonia,601.04,2013,Poland
+Estado de Palestina,78.57,2013,State of Palestine
+Paraguay,106.26,2013,Paraguay
+Catar,452.6,2013,Taste
+Rumanía,272.81,2013,Romania
+Serbia,268.66,2013,Serbia
+Rusia,335.02,2013,Russia
+Arabia Saudita,215.39,2013,Saudi Arabia
+Sudán,2.83,2013,Sudan
+Suecia,526.15,2013,Sweden
+Singapur,153.59,2013,Singapore
+Eslovenia,565.21,2013,Slovenia
+Eslovaquia,405.92,2013,Slovakia
+Senegal,43.9,2013,Senegal
+Surinam,316.64,2013,Surinam
+El Salvador,38.2,2013,El Salvador
+Siria,274.61,2013,Syria
+Togo,23.88,2013,Togo
+Tailandia,205.52,2013,Thailand
+Túnez,120.74,2013,Tunisia
+Türkiye,178.05,2013,Türkiye
+Trinidad y Tobago,278.91,2013,Trinidad and Tobago
+Taiwan,312.59,2013,Taiwan
+Tanzania,7.07,2013,Tanzania
+Ucrania,204.06,2013,Ukraine
+Uganda,12.83,2013,Uganda
+Uruguay,242.33,2013,Uruguay
+Venezuela,143.92,2013,Venezuela
+Viet Nam,21.72,2013,Vietnam
+Yemen,30.89,2013,Yemen
+Sudáfrica,167.09,2013,South Africa
+Zambia,22.51,2013,Zambia
+Zimbabue,63.51,2013,Zimbabwe
+España,583.75,2014,Spain
+Alemania,586.81,2014,Germany
+Reino Unido,572.27,2014,United Kingdom
+Francia,577.93,2014,France
+Italia,695.67,2014,Italy
+Portugal,552.9,2014,Portugal
+Estados Unidos,809.97,2014,USA
+Japón,607.21,2014,Japan
+China,106.06,2014,China
+Emiratos Árabes Unidos,236.94,2014,United Arab Emirates
+Afganistán,47.78,2014,Afghanistan
+Albania,156.9,2014,Albania
+Angola,30.96,2014,Angola
+Argentina,313.48,2014,Argentina
+Austria,598.66,2014,Austria
+Australia,712.92,2014,Australia
+Azerbaiyán,132.62,2014,Azerbaijan
+Bosnia y Herzegovina,230.47,2014,Bosnia and Herzegovina
+Barbados,381.63,2014,Barbados
+Bangladés,4.07,2014,Bangladesh
+Bélgica,563.14,2014,Belgium
+Burkina Faso,14.87,2014,Burkina Faso
+Bulgaria,490.6,2014,Bulgaria
+Baréin,420.19,2014,Bahrain
+Burundi,5.74,2014,Burundi
+Benin,21.85,2014,Benin
+Brunéi,706.77,2014,Brunei
+Bolivia,67.39,2014,Bolivia
+Brasil,208.09,2014,Brazil
+Bahamas,355.19,2014,Bahamas
+Botsuana,160.97,2014,Botswana
+Bielorrusia,359.76,2014,Belarus
+Belice,117.48,2014,Belize
+Canadá,644.85,2014,Canada
+República Democrática del Congo,24.44,2014,Democratic Republic of the Congo
+Suiza,587.6,2014,Swiss
+Costa de Marfil,37.3,2014,Ivory Coast
+Chile,240.16,2014,Chili
+Camerún,15.14,2014,Cameroon
+Colombia,110.7,2014,Colombia
+Costa Rica,214.06,2014,Costa Rica
+Cuba,41.91,2014,Cuba
+Chipre,680.17,2014,Cyprus
+Chequia,535.75,2014,Czechia
+Dinamarca,489.21,2014,Denmark
+República Dominicana,155.88,2014,Dominican Republic
+Argelia,131.23,2014,Algeria
+Ecuador,136.68,2014,Ecuador
+Estonia,573.59,2014,Estonia
+Egipto,59.06,2014,Egypt
+Etiopía,1.76,2014,Ethiopia
+Finlandia,491.81,2014,Finland
+Georgia,258.4,2014,Georgia
+Ghana,30.31,2014,Ghana
+Grecia,591.9,2014,Greece
+Guatemala,111.99,2014,Guatemala
+Hong Kong,89.45,2014,Hong Kong
+Honduras,17.31,2014,Honduras
+Croacia,390.23,2014,Croatia
+Haití,8.29,2014,Haiti
+Hungría,367.16,2014,Hungary
+Indonesia,84.2,2014,Indonesia
+Irlanda,483.42,2014,Ireland
+Israel,345.48,2014,Israel
+India,20.2,2014,India
+Irak,100.41,2014,Iraq
+Irán,171.35,2014,Iran
+Islandia,763.04,2014,Iceland
+Jamaica,67.56,2014,Jamaica
+Jordania,123.59,2014,Jordan
+Kenia,30.26,2014,Kenya
+Kirguistán,216.38,2014,Kyrgyzstan
+Corea del Sur,396.44,2014,South Korea
+Kuwait,478.61,2014,Kuwait
+Kazajistán,262.25,2014,Kazakhstan
+Líbano,103.6,2014,Lebanon
+Sri Lanka,63.23,2014,Sri Lanka
+Liberia,14.22,2014,Liberia
+Lituania,448.39,2014,Lithuania
+Luxemburgo,734.21,2014,Luxembourg
+Letonia,375.54,2014,Latvia
+Libia,417.0,2014,Libya
+Marruecos,100.36,2014,Morocco
+Moldavia,195.24,2014,Moldova
+Madagascar,27.61,2014,Madagascar
+Macedonia del Norte,199.11,2014,North Macedonia
+Malí,10.65,2014,Mali
+Mauritania,11.05,2014,Mauritania
+Malta,717.26,2014,Malta
+Mauricio,175.6,2014,Mauritius
+Malaui,7.73,2014,Malawi
+México,295.37,2014,Mexico
+Malasia,409.96,2014,Malaysia
+Mozambique,14.34,2014,Mozambique
+Nigeria,19.31,2014,Nigeria
+Nicaragua,75.38,2014,Nicaragua
+Países Bajos,546.6,2014,Netherlands
+Noruega,604.82,2014,Norway
+Nueva Zelanda,791.98,2014,New Zealand
+Omán,230.46,2014,Oman
+Panamá,155.02,2014,Panama
+Perú,78.67,2014,Peru
+Filipinas,36.17,2014,Philippines
+Pakistán,15.85,2014,Pakistan
+Polonia,616.95,2014,Poland
+Estado de Palestina,86.93,2014,State of Palestine
+Paraguay,106.12,2014,Paraguay
+Catar,433.21,2014,Taste
+Rumanía,287.09,2014,Romania
+Serbia,280.73,2014,Serbia
+Rusia,345.26,2014,Russia
+Arabia Saudita,220.42,2014,Saudi Arabia
+Sudán,2.81,2014,Sudan
+Suecia,531.5,2014,Sweden
+Singapur,151.19,2014,Singapore
+Eslovenia,568.46,2014,Slovenia
+Eslovaquia,420.96,2014,Slovakia
+Senegal,44.44,2014,Senegal
+Surinam,321.49,2014,Surinam
+El Salvador,40.24,2014,El Salvador
+Siria,316.67,2014,Syria
+Togo,24.89,2014,Togo
+Tailandia,216.61,2014,Thailand
+Túnez,124.73,2014,Tunisia
+Türkiye,184.99,2014,Türkiye
+Trinidad y Tobago,283.41,2014,Trinidad and Tobago
+Taiwan,319.74,2014,Taiwan
+Tanzania,7.36,2014,Tanzania
+Ucrania,214.22,2014,Ukraine
+Uganda,13.34,2014,Uganda
+Uruguay,259.47,2014,Uruguay
+Venezuela,145.43,2014,Venezuela
+Viet Nam,22.7,2014,Vietnam
+Yemen,31.43,2014,Yemen
+Sudáfrica,169.97,2014,South Africa
+Zambia,22.87,2014,Zambia
+Zimbabue,65.32,2014,Zimbabwe
+España,591.36,2015,Spain
+Alemania,589.31,2015,Germany
+Reino Unido,584.59,2015,United Kingdom
+Francia,580.03,2015,France
+Italia,702.12,2015,Italy
+Portugal,566.3,2015,Portugal
+Estados Unidos,823.3,2015,USA
+Japón,609.58,2015,Japan
+China,117.73,2015,China
+Emiratos Árabes Unidos,244.91,2015,United Arab Emirates
+Afganistán,46.59,2015,Afghanistan
+Albania,167.31,2015,Albania
+Angola,31.29,2015,Angola
+Argentina,318.47,2015,Argentina
+Austria,597.87,2015,Austria
+Australia,717.14,2015,Australia
+Azerbaiyán,134.14,2015,Azerbaijan
+Bosnia y Herzegovina,259.09,2015,Bosnia and Herzegovina
+Barbados,387.32,2015,Barbados
+Bangladés,3.97,2015,Bangladesh
+Bélgica,568.13,2015,Belgium
+Burkina Faso,15.82,2015,Burkina Faso
+Bulgaria,523.13,2015,Bulgaria
+Baréin,422.24,2015,Bahrain
+Burundi,5.7,2015,Burundi
+Benin,22.18,2015,Benin
+Brunéi,730.33,2015,Brunei
+Bolivia,71.1,2015,Bolivia
+Brasil,211.18,2015,Brazil
+Bahamas,351.35,2015,Bahamas
+Botsuana,169.93,2015,Botswana
+Bielorrusia,368.69,2015,Belarus
+Belice,140.06,2015,Belize
+Canadá,650.19,2015,Canada
+República Democrática del Congo,24.44,2015,Democratic Republic of the Congo
+Suiza,591.38,2015,Swiss
+Costa de Marfil,37.88,2015,Ivory Coast
+Chile,247.34,2015,Chili
+Camerún,15.24,2015,Cameroon
+Colombia,115.14,2015,Colombia
+Costa Rica,221.89,2015,Costa Rica
+Cuba,42.57,2015,Cuba
+Chipre,687.97,2015,Cyprus
+Chequia,558.06,2015,Czechia
+Dinamarca,497.3,2015,Denmark
+República Dominicana,161.38,2015,Dominican Republic
+Argelia,134.37,2015,Algeria
+Ecuador,139.37,2015,Ecuador
+Estonia,595.16,2015,Estonia
+Egipto,64.42,2015,Egypt
+Etiopía,1.74,2015,Ethiopia
+Finlandia,493.53,2015,Finland
+Georgia,280.59,2015,Georgia
+Ghana,31.01,2015,Ghana
+Grecia,575.43,2015,Greece
+Guatemala,116.61,2015,Guatemala
+Hong Kong,92.24,2015,Hong Kong
+Honduras,17.56,2015,Honduras
+Croacia,402.48,2015,Croatia
+Haití,7.6,2015,Haiti
+Hungría,379.48,2015,Hungary
+Indonesia,65.23,2015,Indonesia
+Irlanda,489.96,2015,Ireland
+Israel,353.26,2015,Israel
+India,21.73,2015,India
+Irak,103.83,2015,Iraq
+Irán,179.0,2015,Iran
+Islandia,787.14,2015,Iceland
+Jamaica,69.88,2015,Jamaica
+Jordania,119.02,2015,Jordan
+Kenia,31.9,2015,Kenya
+Kirguistán,225.61,2015,Kyrgyzstan
+Corea del Sur,411.45,2015,South Korea
+Kuwait,478.01,2015,Kuwait
+Kazajistán,250.68,2015,Kazakhstan
+Líbano,106.74,2015,Lebanon
+Sri Lanka,70.09,2015,Sri Lanka
+Liberia,14.09,2015,Liberia
+Lituania,467.55,2015,Lithuania
+Luxemburgo,733.25,2015,Luxembourg
+Letonia,390.99,2015,Latvia
+Libia,416.01,2015,Libya
+Marruecos,100.81,2015,Morocco
+Moldavia,201.37,2015,Moldova
+Madagascar,28.08,2015,Madagascar
+Macedonia del Norte,205.56,2015,North Macedonia
+Malí,10.92,2015,Mali
+Mauritania,10.34,2015,Mauritania
+Malta,721.73,2015,Malta
+Mauricio,187.53,2015,Mauritius
+Malaui,7.67,2015,Malawi
+México,305.26,2015,Mexico
+Malasia,426.75,2015,Malaysia
+Mozambique,14.79,2015,Mozambique
+Nigeria,47.69,2015,Nigeria
+Nicaragua,76.35,2015,Nicaragua
+Países Bajos,553.33,2015,Netherlands
+Noruega,610.52,2015,Norway
+Nueva Zelanda,803.79,2015,New Zealand
+Omán,235.63,2015,Oman
+Panamá,170.4,2015,Panama
+Perú,81.58,2015,Peru
+Filipinas,37.53,2015,Philippines
+Pakistán,16.48,2015,Pakistan
+Polonia,638.72,2015,Poland
+Estado de Palestina,89.4,2015,State of Palestine
+Paraguay,106.79,2015,Paraguay
+Catar,418.38,2015,Taste
+Rumanía,304.1,2015,Romania
+Serbia,288.52,2015,Serbia
+Rusia,350.44,2015,Russia
+Arabia Saudita,221.36,2015,Saudi Arabia
+Sudán,2.77,2015,Sudan
+Suecia,535.92,2015,Sweden
+Singapur,146.95,2015,Singapore
+Eslovenia,575.42,2015,Slovenia
+Eslovaquia,438.35,2015,Slovakia
+Senegal,45.27,2015,Senegal
+Surinam,340.39,2015,Surinam
+El Salvador,42.04,2015,El Salvador
+Siria,355.22,2015,Syria
+Togo,25.84,2015,Togo
+Tailandia,225.43,2015,Thailand
+Túnez,128.61,2015,Tunisia
+Türkiye,195.08,2015,Türkiye
+Trinidad y Tobago,289.78,2015,Trinidad and Tobago
+Taiwan,326.8,2015,Taiwan
+Tanzania,7.3,2015,Tanzania
+Ucrania,213.66,2015,Ukraine
+Uganda,13.81,2015,Uganda
+Uruguay,276.42,2015,Uruguay
+Venezuela,147.51,2015,Venezuela
+Viet Nam,23.66,2015,Vietnam
+Yemen,32.09,2015,Yemen
+Sudáfrica,172.33,2015,South Africa
+Zambia,22.77,2015,Zambia
+Zimbabue,66.79,2015,Zimbabwe
+España,587.9,2016,Spain
+Alemania,597.24,2016,Germany
+Reino Unido,595.96,2016,United Kingdom
+Francia,662.54,2016,France
+Italia,713.57,2016,Italy
+Portugal,563.07,2016,Portugal
+Estados Unidos,823.3,2016,USA
+Japón,609.58,2016,Japan
+China,117.73,2016,China
+Emiratos Árabes Unidos,244.91,2016,United Arab Emirates
+Afganistán,46.59,2016,Afghanistan
+Albania,167.31,2016,Albania
+Angola,31.29,2016,Angola
+Argentina,318.47,2016,Argentina
+Austria,602.84,2016,Austria
+Australia,717.14,2016,Australia
+Azerbaiyán,134.14,2016,Azerbaijan
+Bosnia y Herzegovina,259.09,2016,Bosnia and Herzegovina
+Barbados,387.32,2016,Barbados
+Bangladés,3.97,2016,Bangladesh
+Bélgica,575.96,2016,Belgium
+Burkina Faso,15.82,2016,Burkina Faso
+Bulgaria,523.13,2016,Bulgaria
+Baréin,422.24,2016,Bahrain
+Burundi,5.7,2016,Burundi
+Benin,22.18,2016,Benin
+Brunéi,730.33,2016,Brunei
+Bolivia,71.1,2016,Bolivia
+Brasil,211.18,2016,Brazil
+Bahamas,351.35,2016,Bahamas
+Botsuana,169.93,2016,Botswana
+Bielorrusia,368.69,2016,Belarus
+Belice,140.06,2016,Belize
+Canadá,650.19,2016,Canada
+República Democrática del Congo,24.44,2016,Democratic Republic of the Congo
+Suiza,594.28,2016,Swiss
+Costa de Marfil,37.88,2016,Ivory Coast
+Chile,247.34,2016,Chili
+Camerún,15.24,2016,Cameroon
+Colombia,115.14,2016,Colombia
+Costa Rica,221.89,2016,Costa Rica
+Cuba,42.57,2016,Cuba
+Chipre,687.97,2016,Cyprus
+Chequia,578.47,2016,Czechia
+Dinamarca,506.92,2016,Denmark
+República Dominicana,161.38,2016,Dominican Republic
+Argelia,134.37,2016,Algeria
+Ecuador,139.37,2016,Ecuador
+Estonia,620.39,2016,Estonia
+Egipto,64.42,2016,Egypt
+Etiopía,1.74,2016,Ethiopia
+Finlandia,553.86,2016,Finland
+Georgia,280.59,2016,Georgia
+Ghana,31.01,2016,Ghana
+Grecia,579.09,2016,Greece
+Guatemala,116.61,2016,Guatemala
+Hong Kong,92.24,2016,Hong Kong
+Honduras,17.56,2016,Honduras
+Croacia,413.97,2016,Croatia
+Haití,7.6,2016,Haiti
+Hungría,392.35,2016,Hungary
+Indonesia,65.23,2016,Indonesia
+Irlanda,512.87,2016,Ireland
+Israel,353.26,2016,Israel
+India,21.73,2016,India
+Irak,103.83,2016,Iraq
+Irán,179.0,2016,Iran
+Islandia,787.14,2016,Iceland
+Jamaica,69.88,2016,Jamaica
+Jordania,119.02,2016,Jordan
+Kenia,31.9,2016,Kenya
+Kirguistán,225.61,2016,Kyrgyzstan
+Corea del Sur,411.45,2016,South Korea
+Kuwait,478.01,2016,Kuwait
+Kazajistán,250.68,2016,Kazakhstan
+Líbano,106.74,2016,Lebanon
+Sri Lanka,70.09,2016,Sri Lanka
+Liberia,14.09,2016,Liberia
+Lituania,455.59,2016,Lithuania
+Luxemburgo,740.36,2016,Luxembourg
+Letonia,345.02,2016,Latvia
+Libia,416.01,2016,Libya
+Marruecos,100.81,2016,Morocco
+Moldavia,201.37,2016,Moldova
+Madagascar,28.08,2016,Madagascar
+Macedonia del Norte,205.56,2016,North Macedonia
+Malí,10.92,2016,Mali
+Mauritania,10.34,2016,Mauritania
+Malta,721.73,2016,Malta
+Mauricio,187.53,2016,Mauritius
+Malaui,7.67,2016,Malawi
+México,305.26,2016,Mexico
+Malasia,426.75,2016,Malaysia
+Mozambique,14.79,2016,Mozambique
+Nigeria,47.69,2016,Nigeria
+Nicaragua,76.35,2016,Nicaragua
+Países Bajos,557.81,2016,Netherlands
+Noruega,615.74,2016,Norway
+Nueva Zelanda,803.79,2016,New Zealand
+Omán,235.63,2016,Oman
+Panamá,170.4,2016,Panama
+Perú,81.58,2016,Peru
+Filipinas,37.53,2016,Philippines
+Pakistán,16.48,2016,Pakistan
+Polonia,667.05,2016,Poland
+Estado de Palestina,89.4,2016,State of Palestine
+Paraguay,106.79,2016,Paraguay
+Catar,418.38,2016,Taste
+Rumanía,327.19,2016,Romania
+Serbia,288.52,2016,Serbia
+Rusia,337.19,2016,Russia
+Arabia Saudita,221.36,2016,Saudi Arabia
+Sudán,2.77,2016,Sudan
+Suecia,540.07,2016,Sweden
+Singapur,146.95,2016,Singapore
+Eslovenia,605.4,2016,Slovenia
+Eslovaquia,452.89,2016,Slovakia
+Senegal,45.27,2016,Senegal
+Surinam,340.39,2016,Surinam
+El Salvador,42.04,2016,El Salvador
+Siria,355.22,2016,Syria
+Togo,25.84,2016,Togo
+Tailandia,225.43,2016,Thailand
+Túnez,128.61,2016,Tunisia
+Türkiye,204.48,2016,Türkiye
+Trinidad y Tobago,289.78,2016,Trinidad and Tobago
+Taiwan,326.8,2016,Taiwan
+Tanzania,7.3,2016,Tanzania
+Ucrania,213.66,2016,Ukraine
+Uganda,13.81,2016,Uganda
+Uruguay,276.42,2016,Uruguay
+Venezuela,147.51,2016,Venezuela
+Viet Nam,23.66,2016,Vietnam
+Yemen,32.09,2016,Yemen
+Sudáfrica,172.33,2016,South Africa
+Zambia,22.77,2016,Zambia
+Zimbabue,66.79,2016,Zimbabwe
+España,602.57,2017,Spain
+Alemania,605.04,2017,Germany
+Reino Unido,598.66,2017,United Kingdom
+Francia,672.18,2017,France
+Italia,727.39,2017,Italy
+Portugal,584.49,2017,Portugal
+Estados Unidos,823.3,2017,USA
+Japón,609.58,2017,Japan
+China,117.73,2017,China
+Emiratos Árabes Unidos,244.91,2017,United Arab Emirates
+Afganistán,46.59,2017,Afghanistan
+Albania,167.31,2017,Albania
+Angola,31.29,2017,Angola
+Argentina,318.47,2017,Argentina
+Austria,610.2,2017,Austria
+Australia,717.14,2017,Australia
+Azerbaiyán,134.14,2017,Azerbaijan
+Bosnia y Herzegovina,259.09,2017,Bosnia and Herzegovina
+Barbados,387.32,2017,Barbados
+Bangladés,3.97,2017,Bangladesh
+Bélgica,581.41,2017,Belgium
+Burkina Faso,15.82,2017,Burkina Faso
+Bulgaria,523.13,2017,Bulgaria
+Baréin,422.24,2017,Bahrain
+Burundi,5.7,2017,Burundi
+Benin,22.18,2017,Benin
+Brunéi,730.33,2017,Brunei
+Bolivia,71.1,2017,Bolivia
+Brasil,211.18,2017,Brazil
+Bahamas,351.35,2017,Bahamas
+Botsuana,169.93,2017,Botswana
+Bielorrusia,368.69,2017,Belarus
+Belice,140.06,2017,Belize
+Canadá,650.19,2017,Canada
+República Democrática del Congo,24.44,2017,Democratic Republic of the Congo
+Suiza,597.09,2017,Swiss
+Costa de Marfil,37.88,2017,Ivory Coast
+Chile,247.34,2017,Chili
+Camerún,15.24,2017,Cameroon
+Colombia,115.14,2017,Colombia
+Costa Rica,221.89,2017,Costa Rica
+Cuba,42.57,2017,Cuba
+Chipre,725.42,2017,Cyprus
+Chequia,599.51,2017,Czechia
+Dinamarca,514.96,2017,Denmark
+República Dominicana,161.38,2017,Dominican Republic
+Argelia,134.37,2017,Algeria
+Ecuador,139.37,2017,Ecuador
+Estonia,641.07,2017,Estonia
+Egipto,64.42,2017,Egypt
+Etiopía,1.74,2017,Ethiopia
+Finlandia,561.74,2017,Finland
+Georgia,280.59,2017,Georgia
+Ghana,31.01,2017,Ghana
+Grecia,585.45,2017,Greece
+Guatemala,116.61,2017,Guatemala
+Hong Kong,92.24,2017,Hong Kong
+Honduras,17.56,2017,Honduras
+Croacia,432.87,2017,Croatia
+Haití,7.6,2017,Haiti
+Hungría,412.15,2017,Hungary
+Indonesia,65.23,2017,Indonesia
+Irlanda,513.65,2017,Ireland
+Israel,353.26,2017,Israel
+India,21.73,2017,India
+Irak,103.83,2017,Iraq
+Irán,179.0,2017,Iran
+Islandia,703.31,2017,Iceland
+Jamaica,69.88,2017,Jamaica
+Jordania,119.02,2017,Jordan
+Kenia,31.9,2017,Kenya
+Kirguistán,225.61,2017,Kyrgyzstan
+Corea del Sur,411.45,2017,South Korea
+Kuwait,478.01,2017,Kuwait
+Kazajistán,250.68,2017,Kazakhstan
+Líbano,106.74,2017,Lebanon
+Sri Lanka,70.09,2017,Sri Lanka
+Liberia,14.09,2017,Liberia
+Lituania,470.37,2017,Lithuania
+Luxemburgo,750.46,2017,Luxembourg
+Letonia,404.1,2017,Latvia
+Libia,416.01,2017,Libya
+Marruecos,100.81,2017,Morocco
+Moldavia,201.37,2017,Moldova
+Madagascar,28.08,2017,Madagascar
+Macedonia del Norte,205.56,2017,North Macedonia
+Malí,10.92,2017,Mali
+Mauritania,10.34,2017,Mauritania
+Malta,721.73,2017,Malta
+Mauricio,187.53,2017,Mauritius
+Malaui,7.67,2017,Malawi
+México,305.26,2017,Mexico
+Malasia,426.75,2017,Malaysia
+Mozambique,14.79,2017,Mozambique
+Nigeria,47.69,2017,Nigeria
+Nicaragua,76.35,2017,Nicaragua
+Países Bajos,565.51,2017,Netherlands
+Noruega,623.16,2017,Norway
+Nueva Zelanda,803.79,2017,New Zealand
+Omán,235.63,2017,Oman
+Panamá,170.4,2017,Panama
+Perú,81.58,2017,Peru
+Filipinas,37.53,2017,Philippines
+Pakistán,16.48,2017,Pakistan
+Polonia,691.44,2017,Poland
+Estado de Palestina,89.4,2017,State of Palestine
+Paraguay,106.79,2017,Paraguay
+Catar,418.38,2017,Taste
+Rumanía,359.44,2017,Romania
+Serbia,288.52,2017,Serbia
+Rusia,342.43,2017,Russia
+Arabia Saudita,221.36,2017,Saudi Arabia
+Sudán,2.77,2017,Sudan
+Suecia,543.31,2017,Sweden
+Singapur,146.95,2017,Singapore
+Eslovenia,632.55,2017,Slovenia
+Eslovaquia,472.79,2017,Slovakia
+Senegal,45.27,2017,Senegal
+Surinam,340.39,2017,Surinam
+El Salvador,42.04,2017,El Salvador
+Siria,355.22,2017,Syria
+Togo,25.84,2017,Togo
+Tailandia,225.43,2017,Thailand
+Túnez,128.61,2017,Tunisia
+Türkiye,213.81,2017,Türkiye
+Trinidad y Tobago,289.78,2017,Trinidad and Tobago
+Taiwan,326.8,2017,Taiwan
+Tanzania,7.3,2017,Tanzania
+Ucrania,213.66,2017,Ukraine
+Uganda,13.81,2017,Uganda
+Uruguay,276.42,2017,Uruguay
+Venezuela,147.51,2017,Venezuela
+Viet Nam,23.66,2017,Vietnam
+Yemen,32.09,2017,Yemen
+Sudáfrica,172.33,2017,South Africa
+Zambia,22.77,2017,Zambia
+Zimbabue,66.79,2017,Zimbabwe
+España,614.37,2018,Spain
+Alemania,612.48,2018,Germany
+Reino Unido,599.95,2018,United Kingdom
+Francia,672.42,2018,France
+Italia,738.4,2018,Italy
+Portugal,607.85,2018,Portugal
+Estados Unidos,823.3,2018,USA
+Japón,609.58,2018,Japan
+China,117.73,2018,China
+Emiratos Árabes Unidos,244.91,2018,United Arab Emirates
+Afganistán,46.59,2018,Afghanistan
+Albania,167.31,2018,Albania
+Angola,31.29,2018,Angola
+Argentina,318.47,2018,Argentina
+Austria,619.06,2018,Austria
+Australia,717.14,2018,Australia
+Azerbaiyán,134.14,2018,Azerbaijan
+Bosnia y Herzegovina,259.09,2018,Bosnia and Herzegovina
+Barbados,387.32,2018,Barbados
+Bangladés,3.97,2018,Bangladesh
+Bélgica,585.39,2018,Belgium
+Burkina Faso,15.82,2018,Burkina Faso
+Bulgaria,523.13,2018,Bulgaria
+Baréin,422.24,2018,Bahrain
+Burundi,5.7,2018,Burundi
+Benin,22.18,2018,Benin
+Brunéi,730.33,2018,Brunei
+Bolivia,71.1,2018,Bolivia
+Brasil,211.18,2018,Brazil
+Bahamas,351.35,2018,Bahamas
+Botsuana,169.93,2018,Botswana
+Bielorrusia,368.69,2018,Belarus
+Belice,140.06,2018,Belize
+Canadá,650.19,2018,Canada
+República Democrática del Congo,24.44,2018,Democratic Republic of the Congo
+Suiza,600.0,2018,Swiss
+Costa de Marfil,37.88,2018,Ivory Coast
+Chile,247.34,2018,Chili
+Camerún,15.24,2018,Cameroon
+Colombia,115.14,2018,Colombia
+Costa Rica,221.89,2018,Costa Rica
+Cuba,42.57,2018,Cuba
+Chipre,746.83,2018,Cyprus
+Chequia,618.43,2018,Czechia
+Dinamarca,522.67,2018,Denmark
+República Dominicana,161.38,2018,Dominican Republic
+Argelia,134.37,2018,Algeria
+Ecuador,139.37,2018,Ecuador
+Estonia,658.7,2018,Estonia
+Egipto,64.42,2018,Egypt
+Etiopía,1.74,2018,Ethiopia
+Finlandia,567.36,2018,Finland
+Georgia,280.59,2018,Georgia
+Ghana,31.01,2018,Ghana
+Grecia,588.51,2018,Greece
+Guatemala,116.61,2018,Guatemala
+Hong Kong,92.24,2018,Hong Kong
+Honduras,17.56,2018,Honduras
+Croacia,466.67,2018,Croatia
+Haití,7.6,2018,Haiti
+Hungría,432.88,2018,Hungary
+Indonesia,65.23,2018,Indonesia
+Irlanda,514.66,2018,Ireland
+Israel,353.26,2018,Israel
+India,21.73,2018,India
+Irak,103.83,2018,Iraq
+Irán,179.0,2018,Iran
+Islandia,714.76,2018,Iceland
+Jamaica,69.88,2018,Jamaica
+Jordania,119.02,2018,Jordan
+Kenia,31.9,2018,Kenya
+Kirguistán,225.61,2018,Kyrgyzstan
+Corea del Sur,411.45,2018,South Korea
+Kuwait,478.01,2018,Kuwait
+Kazajistán,250.68,2018,Kazakhstan
+Líbano,106.74,2018,Lebanon
+Sri Lanka,70.09,2018,Sri Lanka
+Liberia,14.09,2018,Liberia
+Lituania,484.04,2018,Lithuania
+Luxemburgo,758.68,2018,Luxembourg
+Letonia,418.07,2018,Latvia
+Libia,416.01,2018,Libya
+Marruecos,100.81,2018,Morocco
+Moldavia,201.37,2018,Moldova
+Madagascar,28.08,2018,Madagascar
+Macedonia del Norte,205.56,2018,North Macedonia
+Malí,10.92,2018,Mali
+Mauritania,10.34,2018,Mauritania
+Malta,721.73,2018,Malta
+Mauricio,187.53,2018,Mauritius
+Malaui,7.67,2018,Malawi
+México,305.26,2018,Mexico
+Malasia,426.75,2018,Malaysia
+Mozambique,14.79,2018,Mozambique
+Nigeria,47.69,2018,Nigeria
+Nicaragua,76.35,2018,Nicaragua
+Países Bajos,575.83,2018,Netherlands
+Noruega,625.15,2018,Norway
+Nueva Zelanda,803.79,2018,New Zealand
+Omán,235.63,2018,Oman
+Panamá,170.4,2018,Panama
+Perú,81.58,2018,Peru
+Filipinas,37.53,2018,Philippines
+Pakistán,16.48,2018,Pakistan
+Polonia,719.11,2018,Poland
+Estado de Palestina,89.4,2018,State of Palestine
+Paraguay,106.79,2018,Paraguay
+Catar,418.38,2018,Taste
+Rumanía,388.77,2018,Romania
+Serbia,288.52,2018,Serbia
+Rusia,350.42,2018,Russia
+Arabia Saudita,221.36,2018,Saudi Arabia
+Sudán,2.77,2018,Sudan
+Suecia,541.65,2018,Sweden
+Singapur,146.95,2018,Singapore
+Eslovenia,645.51,2018,Slovenia
+Eslovaquia,491.84,2018,Slovakia
+Senegal,45.27,2018,Senegal
+Surinam,340.39,2018,Surinam
+El Salvador,42.04,2018,El Salvador
+Siria,355.22,2018,Syria
+Togo,25.84,2018,Togo
+Tailandia,225.43,2018,Thailand
+Túnez,128.61,2018,Tunisia
+Türkiye,216.68,2018,Türkiye
+Trinidad y Tobago,289.78,2018,Trinidad and Tobago
+Taiwan,326.8,2018,Taiwan
+Tanzania,7.3,2018,Tanzania
+Ucrania,213.66,2018,Ukraine
+Uganda,13.81,2018,Uganda
+Uruguay,276.42,2018,Uruguay
+Venezuela,147.51,2018,Venezuela
+Viet Nam,23.66,2018,Vietnam
+Yemen,32.09,2018,Yemen
+Sudáfrica,172.33,2018,South Africa
+Zambia,22.77,2018,Zambia
+Zimbabue,66.79,2018,Zimbabwe
+España,622.47,2019,Spain
+Alemania,620.51,2019,Germany
+Reino Unido,602.55,2019,United Kingdom
+Francia,672.92,2019,France
+Italia,750.56,2019,Italy
+Portugal,625.45,2019,Portugal
+Estados Unidos,823.3,2019,USA
+Japón,609.58,2019,Japan
+China,117.73,2019,China
+Emiratos Árabes Unidos,244.91,2019,United Arab Emirates
+Afganistán,46.59,2019,Afghanistan
+Albania,167.31,2019,Albania
+Angola,31.29,2019,Angola
+Argentina,318.47,2019,Argentina
+Austria,625.05,2019,Austria
+Australia,717.14,2019,Australia
+Azerbaiyán,134.14,2019,Azerbaijan
+Bosnia y Herzegovina,259.09,2019,Bosnia and Herzegovina
+Barbados,387.32,2019,Barbados
+Bangladés,3.97,2019,Bangladesh
+Bélgica,587.4,2019,Belgium
+Burkina Faso,15.82,2019,Burkina Faso
+Bulgaria,523.13,2019,Bulgaria
+Baréin,422.24,2019,Bahrain
+Burundi,5.7,2019,Burundi
+Benin,22.18,2019,Benin
+Brunéi,730.33,2019,Brunei
+Bolivia,71.1,2019,Bolivia
+Brasil,211.18,2019,Brazil
+Bahamas,351.35,2019,Bahamas
+Botsuana,169.93,2019,Botswana
+Bielorrusia,368.69,2019,Belarus
+Belice,140.06,2019,Belize
+Canadá,650.19,2019,Canada
+República Democrática del Congo,24.44,2019,Democratic Republic of the Congo
+Suiza,585.29,2019,Swiss
+Costa de Marfil,37.88,2019,Ivory Coast
+Chile,247.34,2019,Chili
+Camerún,15.24,2019,Cameroon
+Colombia,115.14,2019,Colombia
+Costa Rica,221.89,2019,Costa Rica
+Cuba,42.57,2019,Cuba
+Chipre,764.82,2019,Cyprus
+Chequia,634.5,2019,Czechia
+Dinamarca,529.26,2019,Denmark
+República Dominicana,161.38,2019,Dominican Republic
+Argelia,134.37,2019,Algeria
+Ecuador,139.37,2019,Ecuador
+Estonia,700.74,2019,Estonia
+Egipto,64.42,2019,Egypt
+Etiopía,1.74,2019,Ethiopia
+Finlandia,571.68,2019,Finland
+Georgia,280.59,2019,Georgia
+Ghana,31.01,2019,Ghana
+Grecia,597.93,2019,Greece
+Guatemala,116.61,2019,Guatemala
+Hong Kong,92.24,2019,Hong Kong
+Honduras,17.56,2019,Honduras
+Croacia,490.23,2019,Croatia
+Haití,7.6,2019,Haiti
+Hungría,453.66,2019,Hungary
+Indonesia,65.23,2019,Indonesia
+Irlanda,524.03,2019,Ireland
+Israel,353.26,2019,Israel
+India,21.73,2019,India
+Irak,103.83,2019,Iraq
+Irán,179.0,2019,Iran
+Islandia,705.91,2019,Iceland
+Jamaica,69.88,2019,Jamaica
+Jordania,119.02,2019,Jordan
+Kenia,31.9,2019,Kenya
+Kirguistán,225.61,2019,Kyrgyzstan
+Corea del Sur,411.45,2019,South Korea
+Kuwait,478.01,2019,Kuwait
+Kazajistán,250.68,2019,Kazakhstan
+Líbano,106.74,2019,Lebanon
+Sri Lanka,70.09,2019,Sri Lanka
+Liberia,14.09,2019,Liberia
+Lituania,494.48,2019,Lithuania
+Luxemburgo,765.28,2019,Luxembourg
+Letonia,431.77,2019,Latvia
+Libia,416.01,2019,Libya
+Marruecos,100.81,2019,Morocco
+Moldavia,201.37,2019,Moldova
+Madagascar,28.08,2019,Madagascar
+Macedonia del Norte,205.56,2019,North Macedonia
+Malí,10.92,2019,Mali
+Mauritania,10.34,2019,Mauritania
+Malta,721.73,2019,Malta
+Mauricio,187.53,2019,Mauritius
+Malaui,7.67,2019,Malawi
+México,305.26,2019,Mexico
+Malasia,426.75,2019,Malaysia
+Mozambique,14.79,2019,Mozambique
+Nigeria,47.69,2019,Nigeria
+Nicaragua,76.35,2019,Nicaragua
+Países Bajos,581.96,2019,Netherlands
+Noruega,632.06,2019,Norway
+Nueva Zelanda,803.79,2019,New Zealand
+Omán,235.63,2019,Oman
+Panamá,170.4,2019,Panama
+Perú,81.58,2019,Peru
+Filipinas,37.53,2019,Philippines
+Pakistán,16.48,2019,Pakistan
+Polonia,747.3,2019,Poland
+Estado de Palestina,89.4,2019,State of Palestine
+Paraguay,106.79,2019,Paraguay
+Catar,418.38,2019,Taste
+Rumanía,417.08,2019,Romania
+Serbia,288.52,2019,Serbia
+Rusia,357.57,2019,Russia
+Arabia Saudita,221.36,2019,Saudi Arabia
+Sudán,2.77,2019,Sudan
+Suecia,539.53,2019,Sweden
+Singapur,146.95,2019,Singapore
+Eslovenia,657.45,2019,Slovenia
+Eslovaquia,502.99,2019,Slovakia
+Senegal,45.27,2019,Senegal
+Surinam,340.39,2019,Surinam
+El Salvador,42.04,2019,El Salvador
+Siria,355.22,2019,Syria
+Togo,25.84,2019,Togo
+Tailandia,225.43,2019,Thailand
+Túnez,128.61,2019,Tunisia
+Türkiye,215.46,2019,Türkiye
+Trinidad y Tobago,289.78,2019,Trinidad and Tobago
+Taiwan,326.8,2019,Taiwan
+Tanzania,7.3,2019,Tanzania
+Ucrania,213.66,2019,Ukraine
+Uganda,13.81,2019,Uganda
+Uruguay,276.42,2019,Uruguay
+Venezuela,147.51,2019,Venezuela
+Viet Nam,23.66,2019,Vietnam
+Yemen,32.09,2019,Yemen
+Sudáfrica,172.33,2019,South Africa
+Zambia,22.77,2019,Zambia
+Zimbabue,66.79,2019,Zimbabwe
+España,624.17,2020,Spain
+Alemania,628.66,2020,Germany
+Reino Unido,632.13,2020,United Kingdom
+Francia,670.89,2020,France
+Italia,760.15,2020,Italy
+Portugal,634.1,2020,Portugal
+Estados Unidos,872.41,2020,USA
+Japón,609.48,2020,Japan
+China,225.22,2020,China
+Emiratos Árabes Unidos,342.5,2020,United Arab Emirates
+Afganistán,46.59,2020,Afghanistan
+Albania,167.31,2020,Albania
+Angola,31.29,2020,Angola
+Argentina,310.35,2020,Argentina
+Austria,630.67,2020,Austria
+Australia,738.34,2020,Australia
+Azerbaiyán,134.14,2020,Azerbaijan
+Bosnia y Herzegovina,259.09,2020,Bosnia and Herzegovina
+Barbados,387.32,2020,Barbados
+Bangladés,3.97,2020,Bangladesh
+Bélgica,589.48,2020,Belgium
+Burkina Faso,15.82,2020,Burkina Faso
+Bulgaria,518.35,2020,Bulgaria
+Baréin,422.24,2020,Bahrain
+Burundi,5.7,2020,Burundi
+Benin,22.18,2020,Benin
+Brunéi,730.33,2020,Brunei
+Bolivia,71.1,2020,Bolivia
+Brasil,218.59,2020,Brazil
+Bahamas,351.35,2020,Bahamas
+Botsuana,169.93,2020,Botswana
+Bielorrusia,397.01,2020,Belarus
+Belice,140.06,2020,Belize
+Canadá,704.42,2020,Canada
+República Democrática del Congo,24.44,2020,Democratic Republic of the Congo
+Suiza,601.57,2020,Swiss
+Costa de Marfil,37.88,2020,Ivory Coast
+Chile,244.14,2020,Chili
+Camerún,15.24,2020,Cameroon
+Colombia,112.28,2020,Colombia
+Costa Rica,221.89,2020,Costa Rica
+Cuba,42.57,2020,Cuba
+Chipre,762.29,2020,Cyprus
+Chequia,660.48,2020,Czechia
+Dinamarca,538.92,2020,Denmark
+República Dominicana,161.38,2020,Dominican Republic
+Argelia,142.3,2020,Algeria
+Ecuador,152.82,2020,Ecuador
+Estonia,713.7,2020,Estonia
+Egipto,68.77,2020,Egypt
+Etiopía,1.74,2020,Ethiopia
+Finlandia,576.73,2020,Finland
+Georgia,280.59,2020,Georgia
+Ghana,31.01,2020,Ghana
+Grecia,607.86,2020,Greece
+Guatemala,116.61,2020,Guatemala
+Hong Kong,92.24,2020,Hong Kong
+Honduras,17.56,2020,Honduras
+Croacia,498.35,2020,Croatia
+Haití,7.6,2020,Haiti
+Hungría,467.88,2020,Hungary
+Indonesia,78.14,2020,Indonesia
+Irlanda,526.26,2020,Ireland
+Israel,384.26,2020,Israel
+India,32.57,2020,India
+Irak,111.96,2020,Iraq
+Irán,189.95,2020,Iran
+Islandia,682.06,2020,Iceland
+Jamaica,69.88,2020,Jamaica
+Jordania,119.02,2020,Jordan
+Kenia,31.9,2020,Kenya
+Kirguistán,225.61,2020,Kyrgyzstan
+Corea del Sur,457.8,2020,South Korea
+Kuwait,478.01,2020,Kuwait
+Kazajistán,228.36,2020,Kazakhstan
+Líbano,106.74,2020,Lebanon
+Sri Lanka,70.09,2020,Sri Lanka
+Liberia,14.09,2020,Liberia
+Lituania,503.94,2020,Lithuania
+Luxemburgo,773.4,2020,Luxembourg
+Letonia,440.67,2020,Latvia
+Libia,462.69,2020,Libya
+Marruecos,114.6,2020,Morocco
+Moldavia,201.37,2020,Moldova
+Madagascar,28.08,2020,Madagascar
+Macedonia del Norte,205.56,2020,North Macedonia
+Malí,10.92,2020,Mali
+Mauritania,10.34,2020,Mauritania
+Malta,721.73,2020,Malta
+Mauricio,187.53,2020,Mauritius
+Malaui,7.67,2020,Malawi
+México,351.66,2020,Mexico
+Malasia,547.01,2020,Malaysia
+Mozambique,14.79,2020,Mozambique
+Nigeria,54.23,2020,Nigeria
+Nicaragua,76.35,2020,Nicaragua
+Países Bajos,586.45,2020,Netherlands
+Noruega,635.62,2020,Norway
+Nueva Zelanda,867.99,2020,New Zealand
+Omán,235.63,2020,Oman
+Panamá,170.4,2020,Panama
+Perú,90.28,2020,Peru
+Filipinas,39.54,2020,Philippines
+Pakistán,20.87,2020,Pakistan
+Polonia,788.64,2020,Poland
+Estado de Palestina,89.4,2020,State of Palestine
+Paraguay,106.79,2020,Paraguay
+Catar,418.38,2020,Taste
+Rumanía,444.07,2020,Romania
+Serbia,353.73,2020,Serbia
+Rusia,361.39,2020,Russia
+Arabia Saudita,221.36,2020,Saudi Arabia
+Sudán,2.77,2020,Sudan
+Suecia,543.15,2020,Sweden
+Singapur,146.95,2020,Singapore
+Eslovenia,656.89,2020,Slovenia
+Eslovaquia,512.71,2020,Slovakia
+Senegal,45.27,2020,Senegal
+Surinam,340.39,2020,Surinam
+El Salvador,42.04,2020,El Salvador
+Siria,466.02,2020,Syria
+Togo,25.84,2020,Togo
+Tailandia,283.28,2020,Thailand
+Túnez,128.61,2020,Tunisia
+Türkiye,223.33,2020,Türkiye
+Trinidad y Tobago,289.78,2020,Trinidad and Tobago
+Taiwan,347.75,2020,Taiwan
+Tanzania,7.3,2020,Tanzania
+Ucrania,204.01,2020,Ukraine
+Uganda,13.81,2020,Uganda
+Uruguay,276.42,2020,Uruguay
+Venezuela,148.87,2020,Venezuela
+Viet Nam,49.04,2020,Vietnam
+Yemen,32.09,2020,Yemen
+Sudáfrica,172.3,2020,South Africa
+Zambia,22.77,2020,Zambia
+Zimbabue,66.79,2020,Zimbabwe
+España,629.13,2021,Spain
+Alemania,633.46,2021,Germany
+Reino Unido,639.66,2021,United Kingdom
+Francia,671.58,2021,France
+Italia,765.75,2021,Italy
+Portugal,644.11,2021,Portugal
+Estados Unidos,872.41,2021,USA
+Japón,609.48,2021,Japan
+China,225.22,2021,China
+Emiratos Árabes Unidos,342.5,2021,United Arab Emirates
+Afganistán,46.59,2021,Afghanistan
+Albania,167.31,2021,Albania
+Angola,31.29,2021,Angola
+Argentina,310.35,2021,Argentina
+Austria,636.14,2021,Austria
+Australia,738.34,2021,Australia
+Azerbaiyán,134.14,2021,Azerbaijan
+Bosnia y Herzegovina,259.09,2021,Bosnia and Herzegovina
+Barbados,387.32,2021,Barbados
+Bangladés,3.97,2021,Bangladesh
+Bélgica,591.19,2021,Belgium
+Burkina Faso,15.82,2021,Burkina Faso
+Bulgaria,518.35,2021,Bulgaria
+Baréin,422.24,2021,Bahrain
+Burundi,5.7,2021,Burundi
+Benin,22.18,2021,Benin
+Brunéi,730.33,2021,Brunei
+Bolivia,71.1,2021,Bolivia
+Brasil,218.59,2021,Brazil
+Bahamas,351.35,2021,Bahamas
+Botsuana,169.93,2021,Botswana
+Bielorrusia,397.01,2021,Belarus
+Belice,140.06,2021,Belize
+Canadá,704.42,2021,Canada
+República Democrática del Congo,24.44,2021,Democratic Republic of the Congo
+Suiza,603.77,2021,Swiss
+Costa de Marfil,37.88,2021,Ivory Coast
+Chile,244.14,2021,Chili
+Camerún,15.24,2021,Cameroon
+Colombia,112.28,2021,Colombia
+Costa Rica,221.89,2021,Costa Rica
+Cuba,42.57,2021,Cuba
+Chipre,766.71,2021,Cyprus
+Chequia,676.15,2021,Czechia
+Dinamarca,546.03,2021,Denmark
+República Dominicana,161.38,2021,Dominican Republic
+Argelia,142.3,2021,Algeria
+Ecuador,152.82,2021,Ecuador
+Estonia,729.37,2021,Estonia
+Egipto,68.77,2021,Egypt
+Etiopía,1.74,2021,Ethiopia
+Finlandia,577.57,2021,Finland
+Georgia,280.59,2021,Georgia
+Ghana,31.01,2021,Ghana
+Grecia,631.46,2021,Greece
+Guatemala,116.61,2021,Guatemala
+Hong Kong,92.24,2021,Hong Kong
+Honduras,17.56,2021,Honduras
+Croacia,521.24,2021,Croatia
+Haití,7.6,2021,Haiti
+Hungría,482.06,2021,Hungary
+Indonesia,78.14,2021,Indonesia
+Irlanda,528.86,2021,Ireland
+Israel,384.26,2021,Israel
+India,32.57,2021,India
+Irak,111.96,2021,Iraq
+Irán,189.95,2021,Iran
+Islandia,695.18,2021,Iceland
+Jamaica,69.88,2021,Jamaica
+Jordania,119.02,2021,Jordan
+Kenia,31.9,2021,Kenya
+Kirguistán,225.61,2021,Kyrgyzstan
+Corea del Sur,457.8,2021,South Korea
+Kuwait,478.01,2021,Kuwait
+Kazajistán,228.36,2021,Kazakhstan
+Líbano,106.74,2021,Lebanon
+Sri Lanka,70.09,2021,Sri Lanka
+Liberia,14.09,2021,Liberia
+Lituania,521.51,2021,Lithuania
+Luxemburgo,775.27,2021,Luxembourg
+Letonia,457.35,2021,Latvia
+Libia,462.69,2021,Libya
+Marruecos,114.6,2021,Morocco
+Moldavia,201.37,2021,Moldova
+Madagascar,28.08,2021,Madagascar
+Macedonia del Norte,205.56,2021,North Macedonia
+Malí,10.92,2021,Mali
+Mauritania,10.34,2021,Mauritania
+Malta,721.73,2021,Malta
+Mauricio,187.53,2021,Mauritius
+Malaui,7.67,2021,Malawi
+México,351.66,2021,Mexico
+Malasia,547.01,2021,Malaysia
+Mozambique,14.79,2021,Mozambique
+Nigeria,54.23,2021,Nigeria
+Nicaragua,76.35,2021,Nicaragua
+Países Bajos,589.33,2021,Netherlands
+Noruega,634.33,2021,Norway
+Nueva Zelanda,867.99,2021,New Zealand
+Omán,235.63,2021,Oman
+Panamá,170.4,2021,Panama
+Perú,90.28,2021,Peru
+Filipinas,39.54,2021,Philippines
+Pakistán,20.87,2021,Pakistan
+Polonia,816.92,2021,Poland
+Estado de Palestina,89.4,2021,State of Palestine
+Paraguay,106.79,2021,Paraguay
+Catar,418.38,2021,Taste
+Rumanía,464.93,2021,Romania
+Serbia,353.73,2021,Serbia
+Rusia,361.39,2021,Russia
+Arabia Saudita,221.36,2021,Saudi Arabia
+Sudán,2.77,2021,Sudan
+Suecia,544.53,2021,Sweden
+Singapur,146.95,2021,Singapore
+Eslovenia,634.9,2021,Slovenia
+Eslovaquia,556.29,2021,Slovakia
+Senegal,45.27,2021,Senegal
+Surinam,340.39,2021,Surinam
+El Salvador,42.04,2021,El Salvador
+Siria,466.02,2021,Syria
+Togo,25.84,2021,Togo
+Tailandia,283.28,2021,Thailand
+Túnez,128.61,2021,Tunisia
+Türkiye,223.33,2021,Türkiye
+Trinidad y Tobago,289.78,2021,Trinidad and Tobago
+Taiwan,347.75,2021,Taiwan
+Tanzania,7.3,2021,Tanzania
+Ucrania,204.01,2021,Ukraine
+Uganda,13.81,2021,Uganda
+Uruguay,276.42,2021,Uruguay
+Venezuela,148.87,2021,Venezuela
+Viet Nam,49.04,2021,Vietnam
+Yemen,32.09,2021,Yemen
+Sudáfrica,172.3,2021,South Africa
+Zambia,22.77,2021,Zambia
+Zimbabue,66.79,2021,Zimbabwe
