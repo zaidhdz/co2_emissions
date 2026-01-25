@@ -22,8 +22,9 @@ These considerations are the reason why no modifications were made to the script
 The model was specified by the following equation:
 
 $$
-\log(\text{CO2}) = \log(\text{GDP_2015_USD}) + \log(\text{POPULATION}) + \log(\text{AREA_KM2}) + \text{ALTERNATIVE_AND_NUCLEAR_ENERGY_SHARE}
+\log(\text{CO2}) = \log(GDP\_2015\_USD) + \log(POPULATION) + \log(AREA\_KM2) + \text{ALTERNATIVE\_AND\_NUCLEAR\_ENERGY\_SHARE}
 $$
+
 
 The logic behind this specification is as follows: CO2 emissions depend on:
 
@@ -56,7 +57,7 @@ These interpretations reflect that the first three variables are in log scale, s
 
 The model performance metrics were as follows:
 
-![Model CO2 Metrics](../outputs/q2_model_metrics.md)
+[Model CO2 Metrics](../outputs/q2_model_metrics.md)
 
 Using the latest model run:
 

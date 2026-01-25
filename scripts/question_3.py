@@ -16,6 +16,8 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 #load data
 print("Loading the data...")
 co2_data=pd.read_csv("../data/df5_cleaned_co2_socioeconomic.csv")
+co2_data = co2_data[co2_data['country'] != 'World']
+
 motor_vehicles=pd.read_csv("../data/motor_vehicles.csv")
 motor_vehicles = motor_vehicles.drop(columns=['pais'])
 
@@ -36,7 +38,7 @@ test  = co2_vehicles[co2_vehicles['date'] > 2010].copy()
 target = 'OIL_CO2'
 
 features = [
-    "POPULATION",
+    #"POPULATION",
     "GDP_2015_USD",
     "IMPUTED_VEHICLES_1K_PEOPLE",
     "ALTERNATIVE_AND_NUCLEAR_ENERGY_SHARE",
@@ -47,19 +49,20 @@ features = [
 
 #Variables needed in log
 log_vars = [
-    "POPULATION",
+    #"POPULATION",
     "GDP_2015_USD",
     "VEHICLES_TOTAL",
+    "AREA_KM2"
     ]
 
 #Features needed for the regression
 final_features = [
-    "log_POPULATION",
+    #"log_POPULATION",
     "log_GDP_2015_USD",
     "log_VEHICLES_TOTAL",
     #"log_SERVICES_2015_USD",
     "ALTERNATIVE_AND_NUCLEAR_ENERGY_SHARE",
-    "AREA_KM2"
+    "log_AREA_KM2"
     ]
 
 
@@ -327,12 +330,12 @@ TOTAL CO2 Simulation
 test_sim = test.loc[mask_test, ['country', 'date', 'CO2', 'OIL_CO2']].copy()
 test_sim['OIL_CO2_sim_vehicles_50pct'] = co2_sim
 
-# Calcular CO2 total bajo el escenario de simulación
+# Sceanrio Simulation
 # CO2_total_shock = CO2_total_real - OIL_CO2_real + OIL_CO2_simulado
 test_sim['CO2_total_shock'] = (
-    test_sim['CO2']           # CO2 total real
-    - test_sim['OIL_CO2']     # Restamos el OIL_CO2 real
-    + test_sim['OIL_CO2_sim_vehicles_50pct']  # Sumamos el OIL_CO2 simulado
+    test_sim['CO2']
+    - test_sim['OIL_CO2'] 
+    + test_sim['OIL_CO2_sim_vehicles_50pct']
 )
 
 #%%
@@ -360,13 +363,12 @@ for i, country in enumerate(countries_to_plot):
     # Plots
     axes[i].plot(train_country['date'], train_country['CO2'],
              'o-', alpha=0.5, label='CO2 total histórico (Train)', 
-             linewidth=2, color='gray')
+             linewidth=2)
     axes[i].plot(test_country['date'], test_country['CO2'],
-             'o-', label='CO2 total real (Test)', linewidth=2, color='blue')
+             'o-', label='CO2 total real (Test)', linewidth=2)
     axes[i].plot(sim_country['date'], sim_country['CO2_total_shock'],
-             'o--', linewidth=2, label='CO2 total – vehicles -50%', color='orange')
+             'o--', linewidth=2, label='CO2 total – vehicles -50%')
     
-    # Línea vertical separando train/test
     axes[i].axvline(x=2010, linestyle=':', linewidth=2, color='black', alpha=0.5)
     
     axes[i].set_title(country, fontweight='bold', fontsize=12)
@@ -377,6 +379,33 @@ for i, country in enumerate(countries_to_plot):
 
 plt.tight_layout()
 plt.savefig("../images/fig9_simulation_co2_total_impact.png", dpi=300)
+
+
+#%%
+
+year_to_analyze = 2023
+
+impact_year = impact_df[impact_df['date'] == year_to_analyze]
+test_year = test_sim[test_sim['date'] == year_to_analyze]
+
+reduction_df = pd.DataFrame({
+    'Country': impact_year['country'],
+    'Total_CO2_Observed': test_year['CO2'],
+    'Total_CO2_EV_shock': test_year['CO2_total_shock'],
+    'Total_CO2_Reduction': test_year['CO2'] - test_year['CO2_total_shock'],
+    'Var %': ((test_year['CO2'] - test_year['CO2_total_shock']) / test_year['CO2']) * 100
+})
+
+#%%
+reduction_df = reduction_df.groupby('Country').sum().reset_index()
+
+# Top 10 countries
+top_total = reduction_df.sort_values('Total_CO2_Reduction', ascending=False).head(10)
+
+# Guardar en Markdown
+with open("../outputs/q3_vehicle_reduction_tables.md", "w") as f:
+    f.write("\n\n## Top 10 Total CO2 Reduction 2023\n\n")
+    f.write(top_total.to_markdown(index=False))
 
 print("""
 ========================================================================================================
