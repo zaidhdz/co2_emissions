@@ -97,6 +97,18 @@ model = LinearRegression(
 model.fit(X_train, y_train)
 
 #%%
+coef_df = pd.DataFrame({
+    "feature": X_train.columns,
+    "coefficient": model.coef_
+}).sort_values("coefficient", ascending=False)
+
+intercept = model.intercept_
+
+coef_df
+
+#%%
+coef_df.to_markdown("../outputs/q2_model_coefficient.md", index=False)
+
 #%%
 # test data
 mask_test = (
@@ -142,7 +154,7 @@ md_text = f"""
 - **MAE:** {test_mae:.4f}
 
 """
-output_path = "../outputs/q1_model_metrics.md"
+output_path = "../outputs/q2_model_metrics.md"
 
 with open(output_path, "w", encoding="utf-8") as f:
     f.write(md_text)
