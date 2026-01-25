@@ -27,7 +27,6 @@ target = 'CO2'
 log_vars = [
     #"PRIMARY_ENERGY_CONSUMPTION",
     "POPULATION",
-    #"AREA_KM2",
     #"URBAN_POPULATION_TOTAL",
     "GDP_2015_USD"]
 
