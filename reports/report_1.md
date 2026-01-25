@@ -1,0 +1,17 @@
+# Question 1: Comprehensive Data Acquisition and Preprocessing
+
+## About the Script
+
+The script is written with the intention of allowing the user to download the data or keep the previous file if it exists in the `data` folder.  
+As you can see, the script downloads three files from World Bank data:
+
+1. `OWID_CB_WIDEF` is the dataset about “CO2 and Greenhouse Gas Emissions”. The dataset is downloaded in wide format, which is lighter than the long version. The data is filtered to cover 1960 to 2023, despite the fact that there is earlier data, with the intention of making it comparable with the other data sources. After the process, a long version is obtained, with the indicators as variables and the year–country as rows.
+
+2. `df2_wbdata_indicator.csv` is the data dictionary of the indicators from World Bank data. It is obtained from the World Bank API. It's useful for exploring the available series, and for using the code to call information from the API, without to explore distints World Bank dataset.
+
+3. `df3_socio_economic` is a dataset obtained using several codes and the API. It contains many socio-economic series by country-year, with the maximum available years from 1960 to 2023. Some series are about population, GDP by sector, motor vehicles, area, etc. The series were added as the models for the exam needed them.
+
+
+## Data Preprocessing
+
+## Statistics in the Data
