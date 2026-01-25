@@ -32,6 +32,6 @@ The data starts at 1960 and ends in 2023. The number of features contains at lea
 
 The CO2 emissions are the core focus of this repository. To distinguish the data about emissions, you can see the next graph, where the global emissions of CO2 are illustrated:
 
-(../images/fig1_global_co2.png)
+![Global CO2 Emissions](../images/fig1_global_co2.png)
 
 The CO2 feature is composed of several CO2 sources. This is particularly important because it allows identifying the possible target feature for the next analysis and avoids double-counting CO2 emissions (for example, avoiding the use of cumulative CO2 data).
