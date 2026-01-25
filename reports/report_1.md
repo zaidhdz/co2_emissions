@@ -23,4 +23,4 @@ The data preprocessing was reduced:
 
 ## Statistics in the Data
 
-[Data summary](../output/r1_summary_dimension.md)
+[Data summary](../outputs/r1_summary_dimension.md)
