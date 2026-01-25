@@ -15,7 +15,7 @@ As you can see, the script downloads three files from World Bank data:
 ## Data Preprocessing
 
 The data preprocessing was reduced:  
-- Obtain tidy data (row by observation and column by variable).  
+- Obtain tidy data (row by observation and column by variable) and clean the names of the columns.  
 - The principal keys of the data are country and year.  
 - For missing values, the script provides the option to drop some variables or countries. I do not recommend dropping anything, but the option is there if you need it.  
 - **The data was not manipulated, extrapolated, imputed, or changed in any way that could modify the information in the dataset. The reason I decided not to touch the data was to avoid data leakage. As I could see in the exam task, some models are required, and manipulating the data before splitting train-test sets is a methodological error.**
@@ -23,4 +23,15 @@ The data preprocessing was reduced:
 
 ## Statistics in the Data
 
+Ideally, if the data wasn't dropped, it will contain 207 countries (2008 because the total World is included).  
+The data starts at 1960 and ends in 2023. The number of features contains at least 99.
+
 [Data summary](../outputs/r1_summary_dimension.md)
+
+### CO2 Emissions
+
+The CO2 emissions are the core focus of this repository. To distinguish the data about emissions, you can see the next graph, where the global emissions of CO2 are illustrated:
+
+(../images/fig1_global_co2.png)
+
+The CO2 feature is composed of several CO2 sources. This is particularly important because it allows identifying the possible target feature for the next analysis and avoids double-counting CO2 emissions (for example, avoiding the use of cumulative CO2 data).
