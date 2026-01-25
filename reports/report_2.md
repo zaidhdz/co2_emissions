@@ -1,4 +1,6 @@
 # Question 2: Predictive Modeling and Scenario Analysis
+## Autor: Zaid Hernandez Solano
+
 
 ## Split the Data
 

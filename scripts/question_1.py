@@ -220,10 +220,39 @@ print("""
 Final countries and variables with most missing values
 ========================================================================================================
 """)
-missing_data=data_final.groupby('country').apply(lambda x: x.isna().sum())
+#Getting the final NAs
+missing_data = data_final.groupby('country').apply(lambda x: x.isna().sum())
 total_na_vars = missing_data.sum(axis=0).sort_values(ascending=False)
-print(total_na_vars.head(20))
+total_na_countries = missing_data.sum(axis=1).sort_values(ascending=False)
+total_na_dataset = data_final.isna().sum().sum()
+
+n_obs = data_final.shape[0]
+n_vars = data_final.shape[1]
+total_values = n_obs * n_vars
+
+# Saving
+with open("../outputs/missing_data_summary.md", "w") as f:
+    # Top 20 features
+    f.write("## Features with most NAs\n\n")
+    f.write(total_na_vars.head(20).to_markdown())
+    # Top 20 countries
+    f.write("\n\n## Countries with most NAs\n\n")
+    f.write(total_na_countries.head(20).to_markdown())
+    # Total missing values
+    f.write("\n\n## Total Missing values in the dataset:\n\n")
+    f.write(str(total_na_dataset))
+    # Relation missing / total values
+    f.write("\n\n## Relation missing values / total values\n\n")
+    f.write(f"{total_na_dataset} / {total_values}\n\n")
+    f.write(f"{(total_na_dataset/total_values)*100:.2f}%\n")
+
+print("-------------------------------------------------------------------------------------------------")
+print("Final Missing Values:")
+print("-------------------------------------------------------------------------------------------------")
+print(total_na_vars.head(20)) 
 print(total_na_countries.head(20))
+print(f"Total Missing values in the dataset: {total_na_dataset}")
+print(f"Relation missing values / total values: {(total_na_dataset/total_values)*100:.2f}%")
 
 #%%
 print("""
@@ -232,9 +261,8 @@ Creating the data summary
 ========================================================================================================
 """)
 
-n_obs = data_final.shape[0]
-n_vars = data_final.shape[1]
 
+total_na_dataset = data_final.isna().sum().sum()
 n_countries = data_final['country'].nunique()
 start_year = data_final['date'].min()
 end_year = data_final['date'].max()
@@ -244,16 +272,18 @@ summary_dim = {
     "Variables": n_vars,
     "Countries": n_countries,
     "Start year": start_year,
-    "End year": end_year}
+    "End year": end_year,
+    "Total values": n_obs * n_vars,
+    "Missing values": total_na_dataset
+}
 
-summary_dim = (
-    pd.DataFrame.from_dict(summary_dim, orient='index', columns=['Valor'])
+summary_dim_df = (
+    pd.DataFrame.from_dict(summary_dim, orient='index', columns=['Value'])
     .rename_axis("Characteristic")
-    .reset_index())
+    .reset_index()
+)
 
-summary_dim.to_markdown(
-    "../outputs/r1_summary_dimension.md",
-    index=False)
+summary_dim_df.to_markdown("../outputs/r1_summary_dimension.md", index=False)
 
 
 #%%
@@ -278,7 +308,7 @@ variables = [
     'GAS_CO2'
 ]
 
-plt.figure()
+plt.figure(figsize=(10, 6))
 
 for var in variables:
     plt.plot(world['date'], world[var], label=var)
@@ -286,7 +316,7 @@ for var in variables:
 plt.xlabel("Year")
 plt.ylabel("Emissions C02 (Million Tonnes)")
 plt.title("Global CO2 emissions by source")
-plt.legend()
+plt.legend(fontsize=8, loc='upper left')
 plt.tight_layout()
 plt.savefig("../images/fig1_global_co2.png", dpi=300)
 plt.close()
@@ -297,7 +327,7 @@ data_2023 = data_final[
     (data_final['date'] == 2023) &
     (data_final['country'] != 'World') ]
 
-top_countries_co2 = data_2023.groupby('country')['CO2_INCLUDING_LUC'].sum().sort_values(ascending=False).head(10)
+top_countries_co2 = data_2023.groupby('country')['CO2'].sum().sort_values(ascending=False).head(10)
 top_data = data_2023[data_2023['country'].isin(top_countries_co2.index)]
 
 #%%
@@ -308,27 +338,29 @@ ax = axes[0]
 
 ax.scatter(
     data_2023['POPULATION'],
-    data_2023['CO2_INCLUDING_LUC'],
+    data_2023['CO2'],
     alpha=0.6,
+    color="green",
     label="Other countries"
 )
 
 ax.scatter(
     top_data['POPULATION'],
-    top_data['CO2_INCLUDING_LUC'],
+    top_data['CO2'],
+    color="red",
     label="Top 10 emitters"
 )
 
 for _, row in top_data.iterrows():
     ax.text(
         row['POPULATION'],
-        row['CO2_INCLUDING_LUC'],
+        row['CO2'],
         row['country'],
         fontsize=8
     )
 
 ax.set_xlabel("Population")
-ax.set_ylabel("CO2 emissions including LUC")
+ax.set_ylabel("CO2 emissions")
 ax.set_title("Standard scale")
 
 
@@ -336,21 +368,23 @@ ax = axes[1]
 
 ax.scatter(
     data_2023['POPULATION'],
-    data_2023['CO2_INCLUDING_LUC'],
+    data_2023['CO2'],
     alpha=0.6,
+    color="green",
     label="Other countries"
 )
 
 ax.scatter(
     top_data['POPULATION'],
-    top_data['CO2_INCLUDING_LUC'],
+    top_data['CO2'],
+    color="red",
     label="Top 10 emitters"
 )
 
 for _, row in top_data.iterrows():
     ax.text(
         row['POPULATION'] * 1.1,
-        row['CO2_INCLUDING_LUC'] * 1.1,
+        row['CO2'] * 1.1,
         row['country'],
         fontsize=8
     )
@@ -358,7 +392,7 @@ for _, row in top_data.iterrows():
 ax.set_xscale("log")
 ax.set_yscale("log")
 ax.set_xlabel("Population (log scale)")
-ax.set_ylabel("CO2 emissions including LUC (log scale)")
+ax.set_ylabel("CO2 emissions (log scale)")
 ax.set_title("Log–log scale")
 ax.legend()
 
@@ -374,7 +408,7 @@ ax = axes[0]
 
 ax.scatter(
     data_2023['GDP_2015_USD'],
-    data_2023['CO2_INCLUDING_LUC'],
+    data_2023['CO2'],
     alpha=0.5,
     color="green",
     label="Other countries"
@@ -382,7 +416,7 @@ ax.scatter(
 
 ax.scatter(
     top_data['GDP_2015_USD'],
-    top_data['CO2_INCLUDING_LUC'],
+    top_data['CO2'],
     color="red",
     label="Top 10 emitters"
 )
@@ -390,13 +424,13 @@ ax.scatter(
 for _, row in top_data.iterrows():
     ax.text(
         row['GDP_2015_USD'],
-        row['CO2_INCLUDING_LUC'],
+        row['CO2'],
         row['country'],
         fontsize=8
     )
 
 ax.set_xlabel("GDP_2015_USD")
-ax.set_ylabel("CO₂ emissions including LUC")
+ax.set_ylabel("CO2 emissions")
 ax.set_title("Standard scale")
 
 
@@ -404,7 +438,7 @@ ax = axes[1]
 
 ax.scatter(
     data_2023['GDP_2015_USD'],
-    data_2023['CO2_INCLUDING_LUC'],
+    data_2023['CO2'],
     alpha=0.5,
     color="green",
     label="Other countries"
@@ -412,7 +446,7 @@ ax.scatter(
 
 ax.scatter(
     top_data['GDP_2015_USD'],
-    top_data['CO2_INCLUDING_LUC'],
+    top_data['CO2'],
     color="red",
     label="Top 10 emitters"
 )
@@ -420,7 +454,7 @@ ax.scatter(
 for _, row in top_data.iterrows():
     ax.text(
         row['GDP_2015_USD'] * 1.1,
-        row['CO2_INCLUDING_LUC'] * 1.1,
+        row['CO2'] * 1.1,
         row['country'],
         fontsize=8
     )
@@ -428,7 +462,7 @@ for _, row in top_data.iterrows():
 ax.set_xscale("log")
 ax.set_yscale("log")
 ax.set_xlabel("GDP_2015_USD (log scale)")
-ax.set_ylabel("CO2 emissions including LUC (log scale)")
+ax.set_ylabel("CO2 emissions (log scale)")
 ax.set_title("Log–log scale")
 ax.legend()
 
@@ -503,7 +537,7 @@ ax.legend()
 
 
 ax.set_ylabel("GDP by sector (2015 USD)")
-ax.set_title("Sectoral composition of GDP – Top CO2 emitters (2023)")
+ax.set_title("Top CO2 emitters: Sectoral composition of GDP")
 
 plt.xticks(rotation=45, ha='right')
 plt.tight_layout()
@@ -518,66 +552,66 @@ fig, axes = plt.subplots(1, 2, figsize=(12, 5))
 ax = axes[0]
 
 ax.scatter(
-    data_2023['INDUSTRY_2015_USD'],
-    data_2023['CO2_INCLUDING_LUC'],
+    data_2023['AREA_KM2'],
+    data_2023['CO2'],
     alpha=0.5,
     color="green",
     label="Other countries"
 )
 
 ax.scatter(
-    top_data['INDUSTRY_2015_USD'],
-    top_data['CO2_INCLUDING_LUC'],
+    top_data['AREA_KM2'],
+    top_data['CO2'],
     color="red",
     label="Top 10 emitters"
 )
 
 for _, row in top_data.iterrows():
     ax.text(
-        row['INDUSTRY_2015_USD'],
-        row['CO2_INCLUDING_LUC'],
+        row['AREA_KM2'],
+        row['CO2'],
         row['country'],
         fontsize=8
     )
 
-ax.set_xlabel("INDUSTRY_2015_USD")
-ax.set_ylabel("CO2 emissions including LUC")
+ax.set_xlabel("AREA_KM2")
+ax.set_ylabel("CO2 emissions")
 ax.set_title("Standard scale")
 
 
 ax = axes[1]
 
 ax.scatter(
-    data_2023['INDUSTRY_2015_USD'],
-    data_2023['CO2_INCLUDING_LUC'],
+    data_2023['AREA_KM2'],
+    data_2023['CO2'],
     alpha=0.5,
     color="green",
     label="Other countries"
 )
 
 ax.scatter(
-    top_data['INDUSTRY_2015_USD'],
-    top_data['CO2_INCLUDING_LUC'],
+    top_data['AREA_KM2'],
+    top_data['CO2'],
     color="red",
     label="Top 10 emitters"
 )
 
 for _, row in top_data.iterrows():
     ax.text(
-        row['INDUSTRY_2015_USD'] * 1.1,
-        row['CO2_INCLUDING_LUC'] * 1.1,
+        row['AREA_KM2'] * 1.1,
+        row['CO2'] * 1.1,
         row['country'],
         fontsize=8
     )
 
 ax.set_xscale("log")
 ax.set_yscale("log")
-ax.set_xlabel("INDUSTRY_2015_USD (log scale)")
-ax.set_ylabel("CO2 emissions including LUC (log scale)")
+ax.set_xlabel("AREA_KM2 (log scale)")
+ax.set_ylabel("CO2 emissions (log scale)")
 ax.set_title("Log–log scale")
 ax.legend()
 
-plt.savefig("../images/fig5_co2_population_2023.png", dpi=300)
+plt.savefig("../images/fig5_co2_km2_2023.png", dpi=300)
 plt.close()
 
 
