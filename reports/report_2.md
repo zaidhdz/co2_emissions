@@ -56,7 +56,7 @@ These interpretations reflect that the first three variables are in log scale, s
 
 The model performance metrics were as follows:
 
-[Model CO2 Metrics](../outputs/q2_model_metrics.md)
+![Model CO2 Metrics](../outputs/q2_model_metrics.md)
 
 Using the latest model run:
 
@@ -94,7 +94,7 @@ Using the latest regression, a scenario where GDP increases by 10% was simulated
 
 5. Graph the results:
 
-[Shock GDP 10%](../images/fig7_simulation_gdp_10pct.png)
+![Shock GDP 10%](../images/fig7_simulation_gdp_10pct.png)
 
 
 ## Observations
