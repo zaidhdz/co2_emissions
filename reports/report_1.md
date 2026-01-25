@@ -14,4 +14,13 @@ As you can see, the script downloads three files from World Bank data:
 
 ## Data Preprocessing
 
+The data preprocessing was reduced:  
+- Obtain tidy data (row by observation and column by variable).  
+- The principal keys of the data are country and year.  
+- For missing values, the script provides the option to drop some variables or countries. I do not recommend dropping anything, but the option is there if you need it.  
+- **The data was not manipulated, extrapolated, imputed, or changed in any way that could modify the information in the dataset. The reason I decided not to touch the data was to avoid data leakage. As I could see in the exam task, some models are required, and manipulating the data before splitting train-test sets is a methodological error.**
+
+
 ## Statistics in the Data
+
+[Data summary](../output/r1_summary_dimension.md)
