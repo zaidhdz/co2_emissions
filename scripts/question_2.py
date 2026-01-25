@@ -12,38 +12,63 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 print("Loading the data...")
 co2_data=pd.read_csv("../data/df5_cleaned_co2_socioeconomic.csv")
 
+co2_data = co2_data[co2_data['country'] != 'World']
 
 #%%
 print("Split the Data")
 train = co2_data[co2_data['date'] <= 2010].copy()
 test  = co2_data[co2_data['date'] > 2010].copy()
 
+
+#---------------------------------------------------------------------------------
+
 #%%
 #Selecting variables
 
 target = 'CO2'
 
-#Variables needed in log
-log_vars = [
-    #"PRIMARY_ENERGY_CONSUMPTION",
+vars_to_interpolate = [
     "POPULATION",
-    #"URBAN_POPULATION_TOTAL",
-    "GDP_2015_USD"]
-
-#Features needed for the regression
-final_features = [
-    #"log_PRIMARY_ENERGY_CONSUMPTION",
-    "log_POPULATION",
-    #"log_URBAN_POPULATION_TOTAL",
-    "log_GDP_2015_USD",
-    "INDUSTRY_SHARE_GDP",
     "AREA_KM2",
-    #"INDUSTRY_SHARE_GDP",
-    "ALTERNATIVE_AND_NUCLEAR_ENERGY_SHARE"#,
-    #"LIFE_EXPECTANCY"
-    ]
+    "GDP_2015_USD",
+    "ALTERNATIVE_AND_NUCLEAR_ENERGY_SHARE",
+    "CO2"
+]
+
+final_features = [
+    "log_POPULATION",
+    "log_GDP_2015_USD",
+    "log_AREA_KM2",
+    "ALTERNATIVE_AND_NUCLEAR_ENERGY_SHARE"
+]
+
+#--------------------------------------------------------------------------------
+
 #%%
-# Create the log features for both: train and test
+#Interpolate train and test separated, it avoids the data leakage 
+
+print("Interpolating the data...")
+
+train[vars_to_interpolate] = (
+    train
+    .sort_values('date')
+    .groupby('country')[vars_to_interpolate]
+    .transform(lambda x: x.interpolate(method='linear')
+                          .ffill()
+                          .bfill()))
+
+test[vars_to_interpolate] = (
+    test
+    .sort_values('date')
+    .groupby('country')[vars_to_interpolate]
+    .transform(lambda x: x.interpolate(method='linear')
+                          .ffill()
+                          .bfill()))
+
+#%%
+print("Creating log variables...")
+
+log_vars = ["POPULATION", "AREA_KM2", "GDP_2015_USD"]
 
 for col in log_vars:
     train[f'log_{col}'] = np.log1p(train[col])
@@ -52,27 +77,6 @@ for col in log_vars:
 train['log_CO2'] = np.log1p(train[target])
 test['log_CO2']  = np.log1p(test[target])
 
-#%%
-#Interpolate train and test separated, it avoids the data leakage 
-
-print("Interpolate the data")
-
-train[final_features] = (
-    train
-    .sort_values('date')
-    .groupby('country')[final_features]
-    .transform(lambda x: x.interpolate(method='linear')
-                          .ffill()
-                          .bfill())
-)
-
-test[final_features] = (
-    test
-    .sort_values('date')
-    .groupby('country')[final_features]
-    .transform(lambda x: x.interpolate(method='linear')
-                          .ffill()
-                          .bfill()))
 
 #%%
 #Drop the NA's
@@ -83,6 +87,12 @@ mask_train = (
 X_train = train.loc[mask_train, final_features]
 y_train = train.loc[mask_train, 'log_CO2']
 
+mask_test = (
+    test[final_features].notna().all(axis=1) &
+    test['log_CO2'].notna())
+
+X_test = test.loc[mask_test, final_features]
+y_test = test.loc[mask_test, 'log_CO2']
 
 #=============================================================================================
 #Model
@@ -193,13 +203,17 @@ for i, country in enumerate(countries_to_plot):
     
     # Plot
     axes[i].plot(train_country['date'], train_country['CO2_real'], 
-                 'o-', label='Real (Train)', color='blue', alpha=0.4)
+                 'o-', label='Real (Train)', #color='blue',
+                   alpha=0.6)
     axes[i].plot(train_country['date'], train_country['CO2_pred'], 
-                 'o--', label='Predicción (Train)', color='green', alpha=0.4)
+                 'o--', label='Predicción (Train)', #color='green', 
+                 alpha=0.6)
     axes[i].plot(test_country['date'], test_country['CO2_real'], 
-                 'o-', label='Real (Test)', color='red', alpha=0.4)
+                 'o-', label='Real (Test)', #color='red', 
+                 alpha=0.6)
     axes[i].plot(test_country['date'], test_country['CO2_pred'], 
-                 'o--', label='Predicción (Test)', color='orange', alpha=0.4)
+                 'o--', label='Predicción (Test)', #color='orange', 
+                 alpha=0.6)
     
     # line split
     axes[i].axvline(x=2010, color='gray', 
@@ -279,13 +293,13 @@ for i, country in enumerate(countries_to_plot):
 
     # Plots
     axes[i].plot(train_country['date'], train_country['CO2_real'],
-        'o-', alpha=0.4, label='Real (Train)' )
+        'o-', alpha=0.6, label='Real (Train)' )
     axes[i].plot(train_country['date'], train_country['CO2_pred'],
-        'o--', alpha=0.4, label='Prediction base (Train)')
+        'o--', alpha=0.6, label='Prediction base (Train)')
     axes[i].plot(test_country['date'], test_country['CO2_real'],
-        'o-', label='Real (Test)')
+        'o-', alpha=0.6, label='Real (Test)')
     axes[i].plot(test_country['date'], test_country['CO2_pred'],
-        'o--', label='Prediction base (Test)')
+        'o--', alpha=0.6, label='Prediction base (Test)')
     axes[i].plot(sim_country['date'], sim_country['CO2_sim_GDP_10pct'],
         '--', linewidth=2, label='Simulation GDP +10%')
     
@@ -317,6 +331,6 @@ print("Simulation saved at ../data/co2_gdp_simulation_test.csv")
 
 print("""
 ========================================================================================================
-Script 2 completed, task 3 solved.
+Script 2 completed, task 2 solved.
 ========================================================================================================
 """)
