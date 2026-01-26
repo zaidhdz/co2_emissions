@@ -208,10 +208,12 @@ Trainnig Model...
 co2_rf = RandomForestClassifier(
     n_estimators=500,
     max_depth=None,
-    min_samples_leaf=10,
+    min_samples_leaf=5,
     random_state=1234,
     n_jobs=-1,
     class_weight='balanced')
+
+
 
 co2_rf.fit(X_train_imputed, y_train)
 
@@ -236,6 +238,7 @@ roc_auc   = roc_auc_score(y_test, y_test_proba)
 cm        = confusion_matrix(y_test, y_test_pred)
 
 #%%
+
 metrics_rf_co2 = f"""
 ## Model Performance 
 
@@ -247,6 +250,8 @@ metrics_rf_co2 = f"""
 
 with open("../outputs/q4_rf_co2_metrics.md", "w") as f:
     f.write(metrics_rf_co2)
+
+
 
 #%%
 

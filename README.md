@@ -4,7 +4,8 @@
 
 ## Creating the Conda Environment (Recommended)
 
-It is recommended to use **Conda** to create the environment using the `environment.yml` file located at the root of the repository.
+The entire repository is written in **Python**. It is recommended to use **Conda** to create the environment using the `environment.yml` file located at the root of the repository.
+
 
 ```bash
 conda env create -f environment.yml
