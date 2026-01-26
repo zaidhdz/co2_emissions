@@ -1,5 +1,5 @@
 # Question 1: Comprehensive Data Acquisition and Preprocessing
-## Autor: Zaid Hernandez Solano
+## Author: Zaid Hernandez Solano
 
 
 ## About the Script

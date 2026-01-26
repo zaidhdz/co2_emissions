@@ -1,5 +1,5 @@
 # Question 3: Fermi Problem and Sensitivity Analysis
-## Autor: Zaid Hernandez Solano
+## Author: Zaid Hernandez Solano
 
 ## Define a New Target Feature
 The target for this exercise was not the total CO2 emissions, but the CO2 emissions coming from oil. The main assumption is that vehicle use affects total CO2 emissions primarily through the emissions originating from oil. This changes the problem compared to the previous model and allows the introduction of the number of vehicles as a predictive feature.

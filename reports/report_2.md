@@ -1,5 +1,5 @@
 # Question 2: Predictive Modeling and Scenario Analysis
-## Autor: Zaid Hernandez Solano
+## Author: Zaid Hernandez Solano
 
 For this model, a regression model was estimated using panel time data. The target feature is `CO2`, which represents CO2 emissions excluding Land Use Change–induced carbon emissions. The predictive features are `log_POPULATION`, `log_GDP_2015_USD`, `log_AREA_KM2`, and `ALTERNATIVE_AND_NUCLEAR_ENERGY_SHARE`.
 
