@@ -292,3 +292,9 @@ plt.tight_layout()
 # Guardar figura
 plt.savefig("../images/fig11_rf_co2_feature_importance_barh.png", dpi=300)
 plt.close()
+
+print("""
+========================================================================================================
+Script 4 completed, task 4 with issues.
+========================================================================================================
+""")
