@@ -62,14 +62,14 @@ The model performance metrics were as follows:
 Using the latest model run:
 
 - **Train Metrics**
-    - **R² Score:** 0.8322  
+    - **R2 Score:** 0.8322  
     - **MSE:** 0.5806  
     - **RMSE:** 0.7620  
     - **MAE:** 0.6043  
     - **Notes:** The R² indicates that approximately 83% of the variance in log(CO2) is explained by the model on the training set. The RMSE and MAE are reasonably low, suggesting good predictive accuracy.
 
 - **Test Metrics**
-    - **R² Score:** 0.8273  
+    - **R2 Score:** 0.8273  
     - **MSE:** 0.5234  
     - **RMSE:** 0.7235  
     - **MAE:** 0.5903  
