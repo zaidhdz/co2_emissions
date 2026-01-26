@@ -49,12 +49,12 @@ As you can see, the model does not have good performance:
 
 The model has an evident problem, probably related to imbalanced classes. It is necessary to explore different thresholds and hyperparameters.
 
-[Confusion Matrix](../images/fig10_rf_co2_confusion_matrix.png)
+![Confusion Matrix](../images/fig10_rf_co2_confusion_matrix.png)
 
 
 ## Feature Importance
 
-[Feature Importance](../images/fig11_rf_co2_feature_importance_barh.png)
+![Feature Importance](../images/fig11_rf_co2_feature_importance_barh.png)
 
 
 ## Policy Based on Results
